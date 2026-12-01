@@ -11,7 +11,7 @@ export const office = {
   streetEn: 'Andrei Șaguna no. 8',  // forma folosita in propozitii (EN)
   locality: 'Cluj-Napoca',
   postalCode: '400103',
-  note: { ro: 'punct de lucru', en: 'work location' }  // afisat langa adresa; nu in JSON-LD si nu in cautarea de pe hartă
+  note: { ro: 'punct de lucru la The Inner Bridge', en: 'work location at The Inner Bridge' }  // TEMPORAR (cat timp spatiul e inchiriat de la The Inner Bridge): mentionare ceruta de contract. Se scoate la mutare. Rămâne: afișat lângă adresă, nu în JSON-LD și nu în căutarea de pe hartă.  // afisat langa adresa; nu in JSON-LD si nu in cautarea de pe hartă
 };
 
 // Retelele sunt aceleasi in ambele limbi; o intrare fara url nu se afiseaza.
