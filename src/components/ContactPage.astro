@@ -8,7 +8,8 @@ const active = 'Contact';
 const labels = page.labels;
 const form = page.form;
 const mapTitle = t.footer.address;
-const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(t.footer.address)}&t=m&z=10&output=embed&iwloc=near`;
+// Pinul se cere dupa `mapQuery` (fara "Nr." / "Ap."), ca Google sa-l puna pe cladire; titlul ramane adresa afisata.
+const mapSrc = `https://maps.google.com/maps?q=${encodeURIComponent(t.footer.mapQuery || t.footer.address)}&t=m&z=16&output=embed&iwloc=near`;
 ---
 <Base t={t} active={active} title={page.title}>
   <section class="page contact-page">

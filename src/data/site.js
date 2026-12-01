@@ -1,17 +1,21 @@
 // Texte generale + nav + FAQ + pagini (RO/EN) — din site-ul furnizat
 
 // Adresa cabinetului (NAP). Se schimba aici, intr-un singur loc:
-// footer (ambele limbi), propozitia din Home, descrierile Contact, JSON-LD si pinul din Google Maps.
-// Aceeasi adresa este si in Google Business Profile.
-// La mutarea de la inceputul anului (Str. Scortarilor nr. 3, 400186): schimbam aici si, in aceeasi zi, adresa din Google Business Profile si pinul de pe harta.
-// Confirmata 12 Nov 2026: pagina de Contact a The Inner Bridge scrie "Locație: Andrei Șaguna nr. 8, Cluj-Napoca"; codul postal 400103 acopera toata strada (nr. 6, 10, 12, 17, 22, 34-36 - toate 400103).
+// footer (ambele limbi), propozitia de pe Home, descrierea SEO de pe Contact, JSON-LD (Person + LocalBusiness) si pinul din Google Maps.
+// Adresa din contractul de spatii (1 Dec 2026): "Piața Mihai Viteazu Nr. 40, Ap. 1, intrare din strada Andrei Șaguna", peste podul de pe Canalul Morii.
+// The Inner Bridge S.R.L. isi scriu singuri adresa "Andrei Șaguna nr. 8" (in T&C si in notificarea GDPR), iar "vizavi de nr. 8" e formularea din anuntul de inchiriere;
+// pe strada, intrarea pare sa nu aiba numar afisat (de confirmat in Street View). Noi nu publicam numarul 8: publicam adresa din contract.
+// Adresa din contract ajunge pe certificatul punctului de lucru si pe facture, deci ea este NAP-ul nostru; "intrare din Str. Andrei Șaguna" ramane doar ca indicatiune, fara numar.
+// "Ap. 1" nu se publica pe site (ramane pe acte si facture), ca sa nu incarci adresa din cautare si de pe harta.
+// Codul postal ramane necompletat pana il confirmam de pe certificat: 400103 era codul strazii Andrei Șaguna, nu al Pietii Mihai Viteazu.
 export const office = {
-  street: 'Andrei Șaguna, Nr. 8',   // forma afisata in footer si in JSON-LD
-  streetRo: 'Andrei Șaguna nr. 8',  // forma folosita in propozitii (RO)
-  streetEn: 'Andrei Șaguna no. 8',  // forma folosita in propozitii (EN)
+  street: 'Piața Mihai Viteazu, Nr. 40',   // forma afisata in footer si in JSON-LD
+  streetRo: 'Piața Mihai Viteazu nr. 40',  // forma folosita in propozitii (RO)
+  streetEn: 'Piața Mihai Viteazu no. 40',  // forma folosita in propozitii (EN)
   locality: 'Cluj-Napoca',
-  postalCode: '400103',
-  note: { ro: 'punct de lucru la The Inner Bridge', en: 'work location at The Inner Bridge' }  // TEMPORAR (cat timp spatiul e inchiriat de la The Inner Bridge): mentionare ceruta de contract. Se scoate la mutare. Rămâne: afișat lângă adresă, nu în JSON-LD și nu în căutarea de pe hartă.  // afisat langa adresa; nu in JSON-LD si nu in cautarea de pe hartă
+  postalCode: '',                          // de completat de pe certificat; cat timp e gol, JSON-LD omite campul
+  note: { ro: 'punct de lucru la The Inner Bridge, intrare din Str. Andrei Șaguna', en: 'work location at The Inner Bridge, entrance from Andrei Șaguna Street' },  // afisat langa adresa; nu in JSON-LD si nu in cautarea de pe harta. Mentionare ceruta de contractul de inchiriere.
+  mapQuery: 'Piața Mihai Viteazu 40, Cluj-Napoca'  // folosit doar pentru iframe-ul hartii, fara "Nr." si fara "Ap." ca sa nimereasca pinul
 };
 
 // Retelele sunt aceleasi in ambele limbi; o intrare fara url nu se afiseaza.
@@ -103,6 +107,7 @@ export const site = {
     footer: {
       address: `${office.street}, ${office.locality}`,
       note: office.note.ro,
+      mapQuery: office.mapQuery,   // folosit de harta de pe Contact, nu se afiseaza
       phone: '+40 723 333 609',
       emails: ['paullucianszaszpsihoterapeut@gmail.com'],
       social
@@ -189,6 +194,7 @@ export const site = {
     footer: {
       address: `${office.street}, ${office.locality}`,
       note: office.note.en,
+      mapQuery: office.mapQuery,   // folosit de harta de pe Contact, nu se afiseaza
       phone: '+40 723 333 609',
       emails: ['paullucianszaszpsihoterapeut@gmail.com'],
       social

@@ -2,14 +2,14 @@
 // Programul: zile confirmate (Luni – Vineri), orele furnizate (16:00 – 20:00).
 // Wording aprobat ca atare (ramas din draft); politica de anulare este textul furnizat, neschimbat.
 // Intrarile alese dupa id vin din FAQ-ul furnizat in site.js, neschimbat; restul este continut nou.
-import { site } from './site.js';
+import { site, office } from './site.js';
 const byId = (id) => site.ro.faq.find((f) => f.id === id);
 
 export const contactRo = {
   title: 'Contact',
   // Text furnizat ca atare (doar diacritice adaugate). Cabinetul este in curs de infiintare, pana sosesc actele.
   notice: 'Cabinet în curs de înființare. Între timp, vă puteți programa pe o listă de așteptare.',
-  hours: 'Luni – Vineri, între 16:00 și 20:00 — la cabinet, Str. Andrei Șaguna nr. 8, sau online', // zile confirmate; orele sunt cele furnizate
+  hours: `Luni – Vineri, între 16:00 și 20:00 — la cabinet, ${office.streetRo}, sau online`, // zile confirmate; orele sunt cele furnizate; adresa vine din office (site.js)
   booking: [
     'Programarea se face telefonic, prin WhatsApp sau prin email. Nu folosesc o platformă de programare online, așa că primul contact este suficient: verificăm împreună orele disponibile și stabilim prima ședință.'
   ],

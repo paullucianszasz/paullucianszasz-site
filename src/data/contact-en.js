@@ -1,14 +1,14 @@
 // Contact (EN) — oglinda lui contact-ro.js; telefon, email si adresa vin din src/data/site.js (footer).
 // Hours as supplied (16:00 – 20:00); days confirmed Monday – Friday. Cancellation policy mirrors the supplied RO text.
 // Entries chosen by id come from the supplied FAQ in site.js, unchanged; the rest is new content.
-import { site } from './site.js';
+import { site, office } from './site.js';
 const byId = (id) => site.en.faq.find((f) => f.id === id);
 
 export const contactEn = {
   title: 'Contact',
   // Mirror of the supplied RO notice (practice still being set up while the paperwork arrives).
   notice: 'The practice is still being set up. In the meantime, you can join a waiting list.',
-  hours: 'Monday – Friday, between 16:00 and 20:00 — at the office, Str. Andrei Șaguna no. 8, or online', // days confirmed; hours as supplied
+  hours: `Monday – Friday, between 16:00 and 20:00 — at the office, ${office.streetEn}, or online`, // days confirmed; hours as supplied; address comes from office (site.js)
   booking: [
     'Bookings are made by phone, WhatsApp or email. I do not use an online scheduling platform, so the first contact is enough: we look at the available hours together and set the first session.'
   ],

@@ -17,7 +17,7 @@ const address = {
   '@type': 'PostalAddress',
   streetAddress: office.street,
   addressLocality: office.locality,
-  postalCode: office.postalCode,
+  ...(office.postalCode ? { postalCode: office.postalCode } : {}),  // codul postal lipseste pana il confirm de pe certificat; campul gol nu intra in JSON-LD
   addressCountry: 'RO'
 };
 
