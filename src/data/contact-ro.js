@@ -10,6 +10,11 @@ export const contactRo = {
   // Text furnizat ca atare (doar diacritice adaugate). Cabinetul este in curs de infiintare, pana sosesc actele.
   notice: 'Cabinet în curs de înființare. Între timp, vă puteți programa pe o listă de așteptare.',
   hours: `Luni – Vineri, între 16:00 și 20:00 — la cabinet, ${office.streetRo}, sau online`, // zile confirmate; orele sunt cele furnizate; adresa vine din office (site.js)
+  // Orientare pentru intrare, 1 Dec 2026: adresa oficiala e pe Piata Mihai Viteazu, dar usa se deschide din promenadea Andrei Șaguna, de pe malul Canalului Morii.
+  // Fiecare cladire de pe mal are podetul propriu; reperul vizual confirmat de user e plactura rotunda cu The Inner Bridge. Nu punem reper comercial (magazinul nu e confirmat) si nu punem numarul 8 ca adresa a usii.
+  locationNote: 'Cabinetul este în ultracentru, la Piața Mihai Viteazu nr. 40, la câteva minute de mers pe jos de Piața Unirii. Intrarea se face din Strada Andrei Șaguna, de pe faleza Canalului Morii: treceți podulețul de pietoni din dreptul intrării, pe care o recunoașteți după plăcuța rotundă cu The Inner Bridge.',
+  // Linkul video e catre reelul public al The Inner Bridge (verificat 1 Dec 2026: post public, cu turul cabinetelor). Folosim adresa canonica, nu share-linkul, care afiseaza „Paul Lucian sent you a reel".
+  locationVideo: { text: 'Vezi în video cum arată spațiul și cum se ajunge la intrare (Facebook, The Inner Bridge Psychology)', href: 'https://www.facebook.com/61584264303218/videos/bine-ai-venit-la-the-inner-bridge-un-spa%C8%9Biu-terapeutic-din-inima-clujului-unde-a/1852667289088965/' },
   booking: [
     'Programarea se face telefonic, prin WhatsApp sau prin email. Nu folosesc o platformă de programare online, așa că primul contact este suficient: verificăm împreună orele disponibile și stabilim prima ședință.'
   ],

@@ -9,6 +9,10 @@ export const contactEn = {
   // Mirror of the supplied RO notice (practice still being set up while the paperwork arrives).
   notice: 'The practice is still being set up. In the meantime, you can join a waiting list.',
   hours: `Monday – Friday, between 16:00 and 20:00 — at the office, ${office.streetEn}, or online`, // days confirmed; hours as supplied; address comes from office (site.js)
+  // Entrance orientation, 1 Dec 2026 — mirrors the RO note: the postal address is on Piața Mihai Viteazu, the door opens from the Canalul Morii promenade on Andrei Șaguna.
+  locationNote: 'The office is in the very centre of the city, at Piața Mihai Viteazu no. 40, a few minutes’ walk from Piața Unirii. The entrance is on Strada Andrei Șaguna, on the Canalul Morii promenade: cross the small footbridge at the door, which you recognise by the round The Inner Bridge sign.',
+  // Public reel by The Inner Bridge Psychology (checked 1 Dec 2026: public post, office tour). Canonical URL, not the share link.
+  locationVideo: { text: 'Watch the video tour of the space and how to find the entrance (Facebook, The Inner Bridge Psychology)', href: 'https://www.facebook.com/61584264303218/videos/bine-ai-venit-la-the-inner-bridge-un-spa%C8%9Biu-terapeutic-din-inima-clujului-unde-a/1852667289088965/' },
   booking: [
     'Bookings are made by phone, WhatsApp or email. I do not use an online scheduling platform, so the first contact is enough: we look at the available hours together and set the first session.'
   ],
