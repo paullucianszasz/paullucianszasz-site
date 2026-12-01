@@ -15,7 +15,7 @@ export const office = {
   locality: 'Cluj-Napoca',
   postalCode: '',                          // de completat de pe certificat; cat timp e gol, JSON-LD omite campul
   note: { ro: 'punct de lucru la The Inner Bridge, intrare din Str. Andrei Șaguna', en: 'work location at The Inner Bridge, entrance from Andrei Șaguna Street' },  // afisat langa adresa; nu in JSON-LD si nu in cautarea de pe harta. Mentionare ceruta de contractul de inchiriere.
-  mapQuery: 'Piața Mihai Viteazu 40, Cluj-Napoca'  // folosit doar pentru iframe-ul hartii, fara "Nr." si fara "Ap." ca sa nimereasca pinul
+  mapQuery: 'The Inner Bridge psychology, Cluj-Napoca'  // pinul se cere dupa locatia lor de pe Google Maps (cad la intrarea de pe faleza / podulet), nu dupa adresa de pe piata; verificat ca ei folosesc acelasi query in iframe-ul de pe siteul lor
 };
 
 // Retelele sunt aceleasi in ambele limbi; o intrare fara url nu se afiseaza.
