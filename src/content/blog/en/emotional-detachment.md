@@ -48,7 +48,7 @@ In practice the difference shows in what you do after a loss. The clinging perso
 
 ## It does not mean less emotion
 
-The word "rational" is widely misunderstood: many people believe REBT recommends a cold-headed life without feelings. It does not. REBT distinguishes an unpleasant emotion that helps you from one that blocks you: concern and anxiety, sadness and depression, disappointment and resentment. The goal is not a weaker emotion, but one that does not make your decisions for you.
+The word "rational" is widely misunderstood: many people believe REBT recommends a cold-headed life without feelings. It does not. REBT distinguishes an unpleasant emotion that helps you from one that blocks you: concern and anxiety, sadness and depression, disappointment and resentment. The goal is not a weaker emotion, but one that does not make your decisions for you. What a decision taken by an emotion looks like minute by minute, and what you can do inside that window, is in [The ninety seconds before you react](/en/blog/the-ninety-seconds-before-you-react/).
 
 Buddhism reaches a similar distinction from another direction: pleasure can be felt fully without clinging, and pain fully without condemnation. If your only options were to feel less or to feel nothing, you have chosen both versions of the same flight.
 

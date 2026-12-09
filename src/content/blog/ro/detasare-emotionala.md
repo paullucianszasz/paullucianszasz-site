@@ -48,7 +48,7 @@ Practic, diferența se vede în ce faci după ce pierzi. Agățatul negociază, 
 
 ## Nu înseamnă mai puțină emoție
 
-Cuvântul „rațional” este înțeles greșit: mulți cred că REBT recomandă o viață cu capul rece, fără sentimente. Nu recomandă asta. REBT face distincția dintre o emoție neplăcută care te ajută și una care te blochează: îngrijorare și anxietate, tristețe și deprimare, dezamăgire și resentiment. Ținta nu e o emoție mai slabă, ci una care nu îți ia deciziile în locul tău.
+Cuvântul „rațional” este înțeles greșit: mulți cred că REBT recomandă o viață cu capul rece, fără sentimente. Nu recomandă asta. REBT face distincția dintre o emoție neplăcută care te ajută și una care te blochează: îngrijorare și anxietate, tristețe și deprimare, dezamăgire și resentiment. Ținta nu e o emoție mai slabă, ci una care nu îți ia deciziile în locul tău. Cum arată, minut cu minut, o decizie pe care ți-o ia emoția, și ce poți face în fereastra respectivă: [Cele 90 de secunde când urcă emoția](/blog/cele-90-de-seunde-cand-urca-emotia/).
 
 Buddhismul ajunge la o distincție asemănătoare din altă parte: se poate simți plăcerea deplin, fără agățare, și durerea deplin, fără condamnare. Dacă alegeai între a simți mai puțin și a nu simți deloc, ai ales ambele variante ale aceleiași fugi.
 
