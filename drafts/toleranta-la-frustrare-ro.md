@@ -3,7 +3,7 @@
 Nepublicat. Salvat 9 Dec 2026 ca să poată fi citit și reluat după reflecție.
 Când îl publicăm, fișierul se mută în `src/content/blog/ro/toleranta-la-frustrare.md`, cu `date:` ziua reală de push, și se face oglinda EN în `src/content/blog/en/frustration-tolerance.md`.
 
-Regule casei, verificate în draft: 6 titluri `h2`, un singur `>`, fără italic, fără separatori `---` în corp (frontmatter-ul de sus e excepție, dispare la mutare în colecție), ghilenele „…", „tu" informal, bold la lead-ul din listuri, max. 2 mențiuni pasive „tulburări de personalitate" (aici: 0).
+Regule casei, verificate în draft: 6 titluri `h2`, un singur `>`, fără italic, fără separatori `---` în corp (frontmatter-ul de sus e excepție, dispare la mutare în colecție), ghilenele „…”, „tu” informal, bold la lead-ul din listuri, max. 2 mențiuni pasive „tulburări de personalitate” (aici: 0).
 
 ---
 title: 'Toleranța la frustrare: ce se întâmplă când nu mai suporti'
@@ -15,17 +15,17 @@ date: 'DE COMPLETAT LA ZIUA PUSH-ULUI'
 
 Ai un lucru pe care vrei să-l duci la capăt și ceva stă în calea lui. Un proiect care nu avansează, un răspuns care întârzie, un copil care nu ascultă a treia oară în aceeași seară, o temă pe care ai tot amânat-o. La un moment dat apare un gând scurt, aproape fizic: nu mai merge așa. După el vine de obicei o mișcare — închizi laptopul, ridici tonul, amâni din nou, cauți ceva care să te liniștească repede.
 
-> „Nu mai suport."
+> „Nu mai suport.”
 
 Propoziția asta e mai interesantă decât pare. Nu descrie durerea, descrie o limită. Și limita respectivă nu e fixă: se mișcă de la o săptămână la alta, în funcție de cât de mult ți se pare că ai putea îndura.
 
 ## Ce înseamnă, de fapt, toleranța la frustrare
 
-În REBT, **gândirea absolutistă** — felul în care o dorință se transformă într-un „trebuie cu necesitate" — naște trei procese: **catastrofarea** (asta e cel mai rău lucru care ți se poate întâmpla), **toleranța scăzută la frustrare** („nu pot îndura asta") și **evaluarea globală** (din câteva eșecuri conchizi că ești un incapabil). Al doilea e cel despre care e acest articol.
+În REBT, **gândirea absolutistă** — felul în care o dorință se transformă într-un „trebuie cu necesitate” — naște trei procese: **catastrofarea** (asta e cel mai rău lucru care ți se poate întâmpla), **toleranța scăzută la frustrare** („nu pot îndura asta”) și **evaluarea globală** (din câteva eșecuri conchizi că ești un incapabil). Al doilea e cel despre care e acest articol.
 
-Forma lui e „nu pot îndura asta", nu „nu îmi place asta". Diferența e uriașă, deși în vorbire seamănă.
+Forma lui e „nu pot îndura asta”, nu „nu îmi place asta”. Diferența e uriașă, deși în vorbire seamănă.
 
-**Disconfortul e informativ** — ceva nu merge, un lucru contează pentru tine, tensiunea crește. E o senzație și are un sfârșit. **Toleranța scăzută e o sentință** — din „nu îmi place" se derivă „nu pot suporta", iar din „nu pot suporta" urmează că trebuie să scapi de situație acum, cu orice preț. Ceea ce se schimbă nu e cât de neplăcut e, ci cât de imposabil devine.
+**Disconfortul e informativ** — ceva nu merge, un lucru contează pentru tine, tensiunea crește. E o senzație și are un sfârșit. **Toleranța scăzută e o sentință** — din „nu îmi place” se derivă „nu pot suporta”, iar din „nu pot suporta” urmează că trebuie să scapi de situație acum, cu orice preț. Ceea ce se schimbă nu e cât de neplăcut e, ci cât de imposabil devine.
 
 Ce măsoară, concret, toleranța la frustrare nu e cât de mult simți, ci cât timp poți rămâne în acțiune în timp ce nu primești ce vrei. Nu e o trăsătură de caracter și nici un talent cu care te naști.
 
@@ -37,7 +37,7 @@ Ce măsoară, concret, toleranța la frustrare nu e cât de mult simți, ci cât
 
 **Dacă scrii cod** — eroarea care apare deși ai făcut totul corect, deploy-ul care pică abia dimineața, un bug care rezistă de trei zile. La asta se adaugă ceva specific meseriei: toleranța la frustrare e practic o cerință tehnică, pentru că aproape nicio problemă grea nu se rezolvă din prima încercare. Cei care cedează la a doua nu sunt mai puțin inteligenți, sunt mai puțin antrenați să stea în necunoscut.
 
-**La telefon** — o instituție, un call center, o școală, o coadă, o livrare care nu vine. Aici frustrarea vine din faptul că celălalt nu poate sau nu vrea să-ți dea ce ai nevoie, iar „nu mai suport" apare ca ton care transformă o cerere într-un conflict.
+**La telefon** — o instituție, un call center, o școală, o coadă, o livrare care nu vine. Aici frustrarea vine din faptul că celălalt nu poate sau nu vrea să-ți dea ce ai nevoie, iar „nu mai suport” apare ca ton care transformă o cerere într-un conflict.
 
 **Cu copiii** — a treia oară în aceeași seară pentru același lucru. Copilul e un gen particular de frustrare: nu-l poți elimina din situație și nu se grăbește. Părinții care ajung să țipe nu sunt de obicei furioși pe copil, sunt la capătul propriei toleranțe.
 
@@ -53,9 +53,9 @@ Orice lucru care contează are o porție de frustrare în el, nu ca accident, ci
 
 **Frustrarea marchează ceea ce contează** — o situație care te lasă rece nu te frustrază. E aceeași idee din [Cele 90 de secunde](/blog/cele-90-de-seunde-cand-urca-emotia/): emoția e informație, nu inamic.
 
-**A numi frustrarea „preț" nu înseamnă a o căuta** — nu există merit în a suferi gratuit, și niciun terapist serios nu recomandă asta.
+**A numi frustrarea „preț” nu înseamnă a o căuta** — nu există merit în a suferi gratuit, și niciun terapist serios nu recomandă asta.
 
-Există o poveste veche, spusă în tradiția buddhistă, despre două săgeți. Un învățător le spune celor care se plâng de viață că oamenii sunt loviți de două ori. Prima săgeată vine din afară și nu o poți evita: sarcina s-a blocat, copilul nu ascultă a treia oară, cel din față a frânat fără motiv. E prețul pe care îl plătește oricine face ceva. A doua săgeată, imediat după prima, ne-o tragem singuri, fără să observăm: „nu ar trebui să fie așa", „nu mai pot asta", „niciodată nu merge". Prima doar doare. A doua te oprește din acțiune.
+Există o poveste veche, spusă în tradiția buddhistă, despre două săgeți. Un învățător le spune celor care se plâng de viață că oamenii sunt loviți de două ori. Prima săgeată vine din afară și nu o poți evita: sarcina s-a blocat, copilul nu ascultă a treia oară, cel din față a frânat fără motiv. E prețul pe care îl plătește oricine face ceva. A doua săgeată, imediat după prima, ne-o tragem singuri, fără să observăm: „nu ar trebui să fie așa”, „nu mai pot asta”, „niciodată nu merge”. Prima doar doare. A doua te oprește din acțiune.
 
 Ce e remarcabil pentru subiectul nostru e momentul în care începe a doua: nu din durere, ci dintr-o propoziție. Iar oamenii care rămân mai mult într-o situație dificilă nu sunt cei care simt mai puțină durere de la prima săgeată. Sunt cei care nu și-au tras a doua. Nu e parte din studiile mele și nu e o tehnică pe care o recomand — e o imagine, și una destul de veche ca să fi rezistat pentru că descrie corect ceva.
 
@@ -65,7 +65,7 @@ Ce e remarcabil pentru subiectul nostru e momentul în care începe a doua: nu d
 
 Rezultatul care ne interesează aici: **cei care și-au reinterpretat situația au rămas semnificativ mai mult la sarcină** decât cei care și-au ascuns furia sau au lăsat-o să treacă prin ei. Supresia și acceptarea nu s-au deosebit una de alta — nici cât timp au rezistat, nici câtă furie au raportat. Aceeași imagine a apărut și în studiul pe pofta de fumat: acolo unde reinterpretarea a funcționat, au scăzut și pofta, și atenția captată de stimul, iar persistența la sarcină a crescut.
 
-De ce contează pentru toleranța la frustrare: **nu a fost vorba despre o persoană mai „rezilientă" decât alta**, ci despre aceeași persoană căreia i s-a schimbat cât de mult a putut îndura, în funcție de ce și-a spus despre situație. Cei cărora le dădusem o formulă de preferință, nu de poruncă, au stat mai mult. E exact lucrul pe care-l lucrăm în ședință: [cum funcționează terapia, modelul ABC](/blog/cum-functioneaza-terapia-modelul-abc/).
+De ce contează pentru toleranța la frustrare: **nu a fost vorba despre o persoană mai „rezilientă” decât alta**, ci despre aceeași persoană căreia i s-a schimbat cât de mult a putut îndura, în funcție de ce și-a spus despre situație. Cei cărora le dădusem o formulă de preferință, nu de poruncă, au stat mai mult. E exact lucrul pe care-l lucrăm în ședință: [cum funcționează terapia, modelul ABC](/blog/cum-functioneaza-terapia-modelul-abc/).
 
 Onest, până la capăt: câteva instrucțiuni date într-un laborator nu sunt o terapie. Ele arată că mecanismul există și că se mișcă repede; restul e muncă, în condițiile tale reale.
 
@@ -73,13 +73,13 @@ Onest, până la capăt: câteva instrucțiuni date într-un laborator nu sunt o
 
 Toleranța la frustrare nu înseamnă să înduri orice, și articolul ăsta ar fi pagubă dacă ar rămâne la varianta scurtă.
 
-**Când costul e real, nu doar neplăcut** — un loc de muncă în care rămâi „încă un an" de patru ori, o relație în care ești tratat cu dispreț sau din care te retragi încet, fără să spui nimic (despre asta am scris în [Nici agățat, nici închis](/blog/detasare-emotionala/)), un proiect în care investești banii și sănătatea în același timp. Aici a pleca e varianta matură.
+**Când costul e real, nu doar neplăcut** — un loc de muncă în care rămâi „încă un an” de patru ori, o relație în care ești tratat cu dispreț sau din care te retragi încet, fără să spui nimic (despre asta am scris în [Nici agățat, nici închis](/blog/detasare-emotionala/)), un proiect în care investești banii și sănătatea în același timp. Aici a pleca e varianta matură.
 
 **Când corpul plătește** — somn, tensiune, boală. Persistența are un preț, iar corpul îl facturează primul.
 
-**Când „a nu renunța" acoperă o decizie amânată** — uneori insistarea e un mod de a nu întreba dacă ce faci mai are sens.
+**Când „a nu renunța” acoperă o decizie amânată** — uneori insistarea e un mod de a nu întreba dacă ce faci mai are sens.
 
-Chiar și tradițiile care lăudă răbdarea pun o condiție: asceza folositoare e cea care nu produce tulburare patologică. Întrebarea utilă nu e „rezist sau renunț", ci „aștept un rezultat sau evit o decizie".
+Chiar și tradițiile care lăudă răbdarea pun o condiție: asceza folositoare e cea care nu produce tulburare patologică. Întrebarea utilă nu e „rezist sau renunț”, ci „aștept un rezultat sau evit o decizie”.
 
 ## Când devine de lucrat
 
@@ -93,12 +93,12 @@ Toleranța la frustrare se învață, nu se recomandă. Nu primești un sfat car
 
 ## Note de lucru, de citit după draft
 
-**Ce e aprobat și ce nu.** Draftul n-a fost validat cuvânt cu cuvânt. Două paragrafe pot fi tăiate dacă ți se par prea mult despre strategii: „Cei cărora le dădusem o formulă de preferință, nu de poruncă, au stat mai mult" și paragraful despre ce se întâmplă în ședință. Paragraful cu „așteptatul" (cozi, livrări) e absorbit în „la telefon", nu e titlu separat.
+**Ce e aprobat și ce nu.** Draftul n-a fost validat cuvânt cu cuvânt. Două paragrafe pot fi tăiate dacă ți se par prea mult despre strategii: „Cei cărora le dădusem o formulă de preferință, nu de poruncă, au stat mai mult” și paragraful despre ce se întâmplă în ședință. Paragraful cu „așteptatul” (cozi, livrări) e absorbit în „la telefon”, nu e titlu separat.
 
 **Unde ar intra stratul Miclea, dacă vrei** (detalii în `research-miclea-frustrare.md`), trei locuri, fără să se simtă ca un citat:
 
-1. În „Când frustrarea nu e o problemă, ci prețul", după cele două săgeți: ideea că rămâi în sarcină atunci când decizi că scopul tău e mai important decât starea ta din minutul acela. Nu e o evaluare corectată, e o prioritate aleasă.
-2. În „Când devine de lucrat", în locul unei părți din paragraful despre ședință: că persistența nu se ține cu voință, ci cu rutină, cu mediu aranjat și cu experiențe mărunte de control — care e exact ce se face între ședințe.
-3. La „Dacă scrii cod": „greșește repede și cât mai precis — învățăm mai mult dintr-o eroare precisă decât dintr-un adevăr ambiguu".
+1. În „Când frustrarea nu e o problemă, ci prețul”, după cele două săgeți: ideea că rămâi în sarcină atunci când decizi că scopul tău e mai important decât starea ta din minutul acela. Nu e o evaluare corectată, e o prioritate aleasă.
+2. În „Când devine de lucrat”, în locul unei părți din paragraful despre ședință: că persistența nu se ține cu voință, ci cu rutină, cu mediu aranjat și cu experiențe mărunte de control — care e exact ce se face între ședințe.
+3. La „Dacă scrii cod”: „greșește repede și cât mai precis — învățăm mai mult dintr-o eroare precisă decât dintr-un adevăr ambiguu”.
 
 **De confirmat înainte de publicare:** dacă formula de reevaluare din studiul din 2011 a fost exact preferința flexibilă (ai confirmat da, dar cuvintele tale, nu ale tezei care citează studiul) și dacă numim studiile în articol așa cum sunt scrise aici, fără cifre de lot.
