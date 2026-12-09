@@ -17,7 +17,7 @@ export const aboutEn = {
       heading: 'The person behind the role',
       paragraphs: [
         'Beyond the role of psychotherapist, I am a person guided by the belief that everyone has an innate capacity for healing and growth. Therapy is not repair, but rediscovering the resources and meaning that are already in you.',
-        'I combine the rigor of the cognitive-behavioral therapies (CBT, REBT, CT-R) with a warm presence, inspired by Buddhist philosophy. In the room you do not find an expert who gives you advice, but an empathic partner. I offer you a safe space and respect for your pace, the goal being that, over time, you can continue on your own.'
+        'I combine the rigor of the cognitive-behavioral therapies (CBT and REBT) with a warm presence, inspired by Buddhist philosophy. In the room you do not find an expert who gives you advice, but an empathic partner. I offer you a safe space and respect for your pace, the goal being that, over time, you can continue on your own.'
       ]
     },
     {

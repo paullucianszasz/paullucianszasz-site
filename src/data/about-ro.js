@@ -19,7 +19,7 @@ export const aboutRo = {
       heading: 'Omul din spatele rolului',
       paragraphs: [
         'Dincolo de rolul de psihoterapeut, sunt un om ghidat de credința că fiecare are o capacitate înnăscută de vindecare și creștere. Terapia nu înseamnă reparație, ci redescoperirea resurselor și a sensului care sunt deja în tine.',
-        'Combin rigoarea terapiilor cognitiv-comportamentale (CBT, REBT, CT-R) cu prezența caldă, inspirată din filosofia budistă. În cabinet nu găsești un expert care îți dă sfaturi, ci un partener empatic. Îți ofer un spațiu sigur și respect pentru ritmul tău, scopul final fiind ca, în timp, să poți continua singur.'
+        'Combin rigoarea terapiilor cognitiv-comportamentale (CBT și REBT) cu prezența caldă, inspirată din filosofia budistă. În cabinet nu găsești un expert care îți dă sfaturi, ci un partener empatic. Îți ofer un spațiu sigur și respect pentru ritmul tău, scopul final fiind ca, în timp, să poți continua singur.'
       ]
     },
     {
