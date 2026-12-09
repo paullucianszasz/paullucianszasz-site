@@ -24,7 +24,7 @@ export const aboutEn = {
       heading: 'Professional journey',
       paragraphs: [
         'I practise CBT and REBT because they are structured, goal-oriented therapies: we establish what you want to change, each session has a clear focus, and progress shows up in your real life, not only in the discussions.',
-        'REBT is the basis of how we work: the distinction between event, interpretation and emotion turns understanding into action. With a doctorate in the field and published research on irrational beliefs and emotion regulation, I stay attentive to the deeper mechanisms, not only to the symptoms.'
+        'I work from a broader cognitive-behavioural framework in which REBT is one of the techniques, not the whole apparatus: the distinction between event, interpretation and emotion is useful, but the work ends in behaviour — what you do during the week between sessions. I graduated from the Doctoral School of Applied Cognitive Psychology at Babeș-Bolyai University and have published research on irrational beliefs and emotion regulation, so I stay attentive to the deeper mechanisms, not only to the symptoms.'
       ]
     },
     {

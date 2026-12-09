@@ -48,7 +48,7 @@ export const education = [
   {
     year: '2020',
     role: 'Diplomă de Doctor în Psihologie',
-    detail: 'Calificativ: Foarte bine / Magna Cum Laude — Universitatea Babeș-Bolyai, Cluj-Napoca. 2013 – 2020, Doctorand, Școala Doctorală de Psihologie Cognitiva, coordonator prof. univ. dr. Mircea Miclea, Departamentul de Psihologie, Universitatea Babeș-Bolyai.',
+    detail: 'Calificativ: Foarte bine / Magna Cum Laude — Universitatea Babeș-Bolyai, Cluj-Napoca. 2013 – 2020, Doctorand, Școala Doctorală de Psihologie Cognitivă Aplicată, coordonator prof. univ. dr. Mircea Miclea, Departamentul de Psihologie, Universitatea Babeș-Bolyai.',
     thesis: 'SELECȚIA STRATEGIILOR DE REGLARE EMOȚIONALĂ ȘI INTENSITATEA AFECTIVĂ'
   },
   {
@@ -135,7 +135,7 @@ export const educationEn = [
   {
     year: '2020',
     role: 'PhD in Psychology',
-    detail: 'Grade: Excellent / Magna Cum Laude — Babeș-Bolyai University, Cluj-Napoca. 2013 – 2020, doctoral student, Doctoral School of Cognitive Psychology, supervisor Prof. Mircea Miclea, Department of Psychology, Babeș-Bolyai University.',
+    detail: 'Grade: Excellent / Magna Cum Laude — Babeș-Bolyai University, Cluj-Napoca. 2013 – 2020, doctoral student, Doctoral School of Applied Cognitive Psychology, supervisor Prof. Mircea Miclea, Department of Psychology, Babeș-Bolyai University.',
     thesis: 'SELECȚIA STRATEGIILOR DE REGLARE EMOȚIONALĂ ȘI INTENSITATEA AFECTIVĂ'
   },
   {

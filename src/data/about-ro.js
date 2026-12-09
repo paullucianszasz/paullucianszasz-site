@@ -26,7 +26,7 @@ export const aboutRo = {
       heading: 'Parcurs profesional',
       paragraphs: [
         'Practic CBT și REBT pentru că sunt terapii structurate și orientate spre obiective: stabilim ce vrei să schimbi, fiecare ședință are un subiect clar, iar progresul se vede în viața ta reală, nu doar în discuții.',
-        'REBT stă la baza modului în care lucrăm: distincția dintre eveniment, interpretare și emoție transformă înțelegerea în acțiune. Având doctorat în domeniu și cercetări publicate despre credințe iraționale și reglare emoțională, rămân mereu atent la mecanismele profunde, nu doar la simptome.'
+        'Lucrez dintr-un cadru cognitiv-comportamental mai larg, în care REBT e una dintre tehnici, nu tot aparatul: distincția dintre eveniment, interpretare și emoție e utilă, dar munca se termină în comportament — ce faci în săptămâna dintre ședințe. Am absolvit Școala Doctorală de Psihologie Cognitivă Aplicată la Babeș-Bolyai și am publicat cercetări despre credințe iraționale și reglare emoțională, așa că rămân atent la mecanismele profunde, nu doar la simptome.'
       ]
     },
     {
