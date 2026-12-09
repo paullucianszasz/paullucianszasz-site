@@ -19,25 +19,25 @@ mirror: '/en/blog/i-knew-what-to-do-why-didnt-i-do-it/'
 date: 'DE COMPLETAT LA ZIUA PUSH-ULUI'
 ---
 
-Ai înțeles deja de ce reacționezi așa. Știi de unde vine, știi ce se întâmplă înaintea exploziei, ai citit explicația și ți s-a părut corect. Și totuși, data viitoare, reactionezi la fel, iar după aceea vine și fraza: „știam că nu trebuie să fac asta”.
+Ai înțeles deja de ce reacționezi așa. Știi de unde vine, știi ce se întâmplă înaintea exploziei, ai citit explicația și ți s-a părut corect. Și totuși, data viitoare, reacționezi la fel, iar după aceea vine și fraza: „știam că nu trebuie să fac asta”.
 
-Propoziția asta e cea mai frecventă pe care o aud în cabinet. Nu e o mărturie despre lene sau despre slăbiciune. E o descriere corectă a modului în care funcționează învățarea.
+E o propoziție pe care o găsești în aproape orice carte de psihoterapie, și pe care, dacă te gândești, ai spus-o și tu. Nu e o mărturie despre lene sau despre slăbiciune. E o descriere corectă a modului în care funcționează învățarea.
 
 > „Rațional, știu. Și totuși.”
 
-Distența dintre cele două jumătăți nu e un defect de caracter. E distanța dintre două tipuri de informație care nu se convertesc unul în altul prin simpla repetare a primului.
+Distanța dintre cele două jumătăți ale propoziției nu e un defect de caracter. E distanța dintre două tipuri de informație care nu se convertesc unul în altul prin simpla repetare a primului.
 
 ## Ce se întâmplă când „ști” dar nu faci
 
-Credințele care îți produc suferința nu sunt stocate în cap ca niște propoziții pe care le poți cita, ci ca niște predicții despre ce se va întâmpla dacă faci anumite lucruri. „Dă-i telefonul și o să râdă de mine”, „intră în ședință și o să îngheț”, „rămâi fără telefonul ăsta și o să fie insuportabil”.
+Credințele care îți produc suferința nu sunt stocate în cap ca niște propoziții pe care le poți cita, ci ca niște predicții despre ce se va întâmpla dacă faci anumite lucruri. „Dă-i telefonul și o să râdă de mine”, „intră în ședință și o să îngheț”, „spune nu și o să mă urască”.
 
 Un argument nu atinge o predicție. Îți poți explica temeinic de ce teama e disproporționată, iar corpul tău să se pregătească pentru acel pericol exact ca înainte, pentru că dovada pe care o cere nu e logică, e una trăită. Am descris în [Cele 90 de secunde](/blog/cele-90-de-seunde-cand-urca-emotia/) cum reacția pornește înaintea discuției interioare — raționamentul sosește pe urmă, când valul e deja acolo.
 
-Deci „știu și totuși” nu e o contradicție. E un mecanism care funcționează exact cum trebuie: ai informat o parte a sistemului, nu ai informat partea care conduce.
+Deci „știu și totuși” nu e o contradicție. E un mecanism care funcționează exact cum trebuie: ai informat o parte a sistemului, nu partea de unde se pornesc faptele.
 
 ## Unde se vede cel mai des
 
-**La muncă, pe ce amâni** — știi exact ce ai de scris, de trimis, de terminat. Nu faci. Amânarea nu e lene: e o protecție cu două câștiguri, scapi de disconfort acum și scade dovada că ai putea eșua.
+**La muncă, pe ce amâni** — știi exact ce ai de scris, de trimis, de terminat. Nu faci. Amânarea nu e lene: e o protecție cu două câștiguri: scapi de disconfort acum și amâni dovada că ai putea eșua.
 
 **Când lucrezi cu calculatorul toată ziua** — știi că trebuie să testezi înainte să urce în producție, că trebuie să ceri un review, că trebuie să nu rescrii de la zero. Faci exact invers, pentru că a doua înseamnă să recunoști cu voce tare că nu știi încă.
 
@@ -59,7 +59,7 @@ Coordonatorul meu de doctorat, Mircea Miclea, formulează asta simplu: creierul 
 
 Trei lucruri urmează din asta, și toate sunt mai plictisitoare decât orice revelație:
 
-**Un singur trial nu rescrie nimic** — o experiență izolată nu schimbă un tipar țesut în ani. Ceea ce schimbă lucrurile e seria, făcută în contexte diferite, nu momentul eroic.
+**Un singur lucru făcut nu rescrie nimic** — o experiență izolată nu schimbă un tipar țesut în ani. Ceea ce schimbă lucrurile e seria, făcută în contexte diferite, nu momentul eroic.
 
 **Rutinele țin ceea ce emoția nu mai ține** — Miclea le descrie pe cele automatizate ca fiind „insensibile la recompense”: le faci pentru că contextul le cheamă, nu pentru că le-ai decis. Conduci la fel și când ești trist, și când ești vesel, pentru că condusul a încetat să mai depindă de cum te simți. Când un comportament devine rutină, nu mai ai nevoie de curaj ca să-l produci.
 
@@ -87,9 +87,9 @@ Iar dacă „știu și totuși” vine cu oboseală de ani de zile, cu panică s
 
 ## Cum arată asta într-o ședință
 
-Dacă metoda de mai sus sună de parcă ar trebui s-o faci singur, nu asta e ideea. experiența care schimbă o predicție nu se aranjează bine de una singură: se dozează. Prea puțin și nu testezi nimic; prea mult și fugi, iar fuga confirmă tocmai ceea ce îți era teamă.
+Dacă metoda de mai sus sună de parcă ar trebui s-o faci singur, nu asta e ideea. Experiența care schimbă o predicție nu se aranjează bine de una singură: se dozează. Prea puțin și nu testezi nimic; prea mult și fugi, iar fuga confirmă tocmai ceea ce îți era teamă.
 
-În ședință, ordinea e inversă față cum ți-ai închipui terapia:
+În ședință, ordinea e inversă față de cum ți-ai închipui terapia:
 
 **Pornim de la ce ai făcut, nu de la ce ai înțeles** — ce ai încercat în săptămâna respectivă, cum a mers, unde ai renunțat.
 
