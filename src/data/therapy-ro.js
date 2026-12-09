@@ -19,13 +19,14 @@ export const therapyRo = {
     { t: 'p', v: 'Terapia nu este un proces universal valabil și nu înseamnă să „repari” ceva ce ar fi defect în tine. Este un spațiu colaborativ în care explorăm cu blândețe tiparele care te blochează și construim instrumente practice care te ajută să te simți stabil, rezilient și împăcat.' },
     { t: 'p', v: 'În practica mea integrez **Terapia Cognitiv-Comportamentală (CBT)** și **Terapia Rațional-Emotivă și Comportamentală (REBT)** — două abordări active, bazate pe dovezi științifice.' },
     { t: 'p', v: 'Nu ești sigur de ce tip de ajutor cauți? Am scris un ghid scurt despre [diferența dintre psiholog și psihoterapeut](/blog/psiholog-sau-psihoterapeut/), în România: ce titluri sunt protejate prin lege și ce merită să întrebi înainte de prima ședință.' },
-    { t: 'h4', v: '1. Terapia Cognitiv-Comportamentală (CBT): Înțelegerea minții tale' },
-    { t: 'p', v: 'Când trecem prin perioade dificile, gândurile pot deveni copleșitoare, distorsionate sau excesiv de autocritice. CBT oferă un cadru suportiv în care poți examina aceste tipare fără judecată.' },
+    { t: 'h4', v: '1. Terapia Cognitiv-Comportamentală (CBT): gânduri, emoții și comportament' },
+    { t: 'p', v: 'Când trecem prin perioade dificile, nu se schimbă doar gândurile: se schimbă și comportamentul — ce eviți, ce amâni, ce repeți până la epuizare. CBT lucrează cu ambele, pentru că gândul și comportamentul se întrețin reciproc. Examinăm tiparele fără judecată și le lucrăm în concret.' },
     { t: 'p', v: 'Împreună:' },
     { t: 'ul', lead: true, v: [
       '**Rezolvăm emoțiile copleșitoare:** descompunem stresul, anxietatea sau tristețea complexe în bucăți gestionabile.',
       '**Identificăm tiparele care nu te ajută:** recunoaștem modurile subtile în care mintea ta sare la cel mai rău scenariu sau te blochează.',
-      '**Construim instrumente pentru zi de zi:** înveți strategii concrete cu care să răspunzi provocărilor vieții cu claritate și încredere.'
+      '**Lucrăm și cu comportamentul:** identificăm ce eviți și ce amâni, apoi urcăm treptat spre ce te oprește, ca dovada să vină din ce ai făcut, nu din ce ți-ai explicat.',
+      '**Construim rutină, nu doar intenție:** aranjăm orele, locul și pașii mici, ca schimbarea să țină și în diminețile în care nu ai chef. O schimbare care depinde de dispoziție se oprește repede.'
     ] },
     { t: 'h4', v: '2. Terapia Rațional-Emotivă și Comportamentală (REBT): Redobândirea libertății emoționale' },
     { t: 'p', v: 'Așteptările interne rigide — acel „trebuie să nu eșuez” sau „lucrurile ar trebui să fie altfel” — duc de multe ori la epuizare. REBT te ajută să renunți la aceste cerințe nerealiste și să cultivi autocompasiunea.' },

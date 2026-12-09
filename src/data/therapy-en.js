@@ -15,13 +15,14 @@ export const therapyEn = {
     { t: 'p', v: 'Therapy is not a one-size-fits-all process, nor is it about fixing what is "broken" in you. It is a collaborative space where we gently explore the patterns holding you back and build practical tools to help you feel grounded, resilient, and at peace.' },
     { t: 'p', v: 'In my practice, I integrate **Cognitive Behavioral Therapy (CBT)** and **Rational Emotive Behavior Therapy (REBT)** — two active, evidence-based approaches.' },
     { t: 'p', v: 'Not sure what kind of help you are looking for? I wrote a short guide to [the difference between a psychologist and a psychotherapist](/en/blog/psychologist-or-psychotherapist/) in Romania: which titles are protected by law and what to ask before the first session.' },
-    { t: 'h4', v: '1. Cognitive Behavioral Therapy (CBT): Understanding Your Mind' },
-    { t: 'p', v: 'When we are going through difficult times, our thoughts can become overwhelming, distorted, or overly self-critical. CBT offers a supportive lens to examine these thought patterns without judgment.' },
+    { t: 'h4', v: '1. Cognitive Behavioral Therapy (CBT): thoughts, feelings and behaviour' },
+    { t: 'p', v: 'In difficult periods it is not only thinking that changes — behaviour changes too: what you avoid, what you postpone, what you repeat until you are exhausted. CBT works on both, because thoughts and behaviour keep each other going. We look at these patterns without judgment and we work on them in concrete terms.' },
     { t: 'p', v: 'Together, we will:' },
     { t: 'ul', lead: true, v: [
       '**Unpack overwhelming feelings:** break down complex stress, anxiety, or sadness into manageable pieces so they feel less daunting.',
       '**Identify unhelpful thought loops:** recognise the subtle ways your mind might be jumping to the worst-case scenario or holding you back.',
-      '**Build practical daily tools:** learn actionable strategies to respond to life\'s challenges with clarity and steady confidence.'
+      '**Work with behaviour too:** we map what you avoid and postpone, then move up in steps toward what stops you, so the evidence comes from what you did, not from what you explained to yourself.',
+      '**Build routines, not just intentions:** we arrange the time, the place and the small steps, so the change still holds on mornings when you do not feel like it. Change that depends on mood tends to stop early.'
     ] },
     { t: 'h4', v: '2. Rational Emotive Behavior Therapy (REBT): Reclaiming Emotional Freedom' },
     { t: 'p', v: 'Rigid internal expectations — the unspoken "I must not fail" or "Things should be different" — often lead to exhaustion. REBT helps you let go of these unrealistic demands and cultivate self-compassion.' },
