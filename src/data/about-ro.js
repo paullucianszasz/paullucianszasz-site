@@ -1,4 +1,4 @@
-// Despre mine (RO) — ordinea: Omul din spatele rolului / Parcurs profesional / Credentials & accreditation / Voluntariat
+// Despre mine (RO) — ordinea: Omul din spatele rolului / Parcurs profesional / Calificări și acreditări / Voluntariat
 // Textul scurtat, dat de client, aplicat verbatim; paragrafe despre parteneriat au fost inlocuite.
 // Lista CV vine din src/data/cv.js, neschimbata.
 import {
@@ -30,9 +30,9 @@ export const aboutRo = {
       ]
     },
     {
-      heading: 'Credentials & accreditation',
+      heading: 'Calificări și acreditări',
       paragraphs: [
-        'Psiholog cu drept de liberă practică în Psihoterapii cognitive și comportamentale Practicant sub Supervizare.',
+        'Psiholog cu drept de liberă practică în Psihoterapii cognitive și comportamentale, Practicant sub Supervizare.',
         'Nu listez numărul de registru aici, pentru că îl poți verifica direct în registrul public al Colegiului Psihologilor din România.'
       ],
       blocks: [
