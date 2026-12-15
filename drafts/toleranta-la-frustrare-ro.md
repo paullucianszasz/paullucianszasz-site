@@ -5,11 +5,24 @@ Când îl publicăm, fișierul se mută în `src/content/blog/ro/toleranta-la-fr
 
 Regule casei, verificate în draft: 6 titluri `h2`, un singur `>`, fără italic, fără separatori `---` în corp (frontmatter-ul de sus e excepție, dispare la mutare în colecție), ghilenele „…”, „tu” informal, bold la lead-ul din listuri, max. 2 mențiuni pasive „tulburări de personalitate” (aici: 0).
 
+## Ce-mi trebuie de la tine ca să urce (cinci rânduri, când ai lucrările deschise)
+
+Secțiunea „Ce am măsurat noi” susține rezultate din cercetările tale. Regulă pe site: nimic publicat fără text primar citit, deci astea cinci nu pot fi ghicite de mine.
+
+1. **Care lucrare anume** pentru paragraful cu furia și sarcina de persistență: Szász, Szentagotai & Hofmann (2011, *Behaviour Research and Therapy* 49:114–119, „The Effect of Emotion Regulation Strategies on Anger") sau Szász, Hofmann, Heilman & Curtiss (2016, *Cognitive Behaviour Therapy* 45:479–495)? Iar pentru pofta de fumat: Szász, Szentagotai & Hofmann (2012, BRAT 50:333–340) — confirmă.
+2. **Câți participanți** (N) în fiecare dintre cele două.
+3. **Ce condiții au existat efectiv**: am scris „reevaluare, supresie, acceptare”. Există într-adevăr o condiție de acceptare, sau a fost alta (expresie, condiție de control)?
+4. **Cum s-a măsurat persistența**: sarcină de cât timp, sau câte încercări? Ceva rezolvabil sau ceva conceput să eșueze?
+5. **Textul exact al instrucțiunilor** din secțiunea Method / Procedure, în special pentru reevaluare. Motul: articolul spune „Cei cărora le dădusem o formulă de preferință, nu de poruncă, au stat mai mult” — asta presupune că instrucțiunile erau formulations REBT. Dacă instrucțiunile au fost generice („reinterpretază situația”), fraza se rescrie, nu se publică.
+
+Bonus, dacă le ai la îndemână: dacă supresia și acceptarea chiar nu s-au deosebit (și cu ce prag), și ce cifră se poate publica din rezultate.
+De copiat în chat: copy-paste din Method e de ajuns, nu am nevoie de PDF.
+
 ---
 title: 'Toleranța la frustrare: ce se întâmplă când nu mai suporti'
 description: 'Ce este toleranța la frustrare, unde apare în muncă, în relații și în învățat, când frustrarea e prețul necesar al unui lucru care contează și ce am măsurat în studiile noastre.'
 excerpt: 'Toleranța la frustrare nu e cât de mult înduri, ci cât timp poți rămâne într-o situație care nu-ți dă ce vrei fără s-o părăsești sau să o deteriorezi.'
-mirror: '/en/blog/frustration-tolerance/'
+mirror: 'frustration-tolerance'
 date: 'DE COMPLETAT LA ZIUA PUSH-ULUI'
 ---
 
