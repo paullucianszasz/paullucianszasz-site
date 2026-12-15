@@ -49,7 +49,7 @@ export const education = [
     year: '2020',
     role: 'Diplomă de Doctor în Psihologie',
     detail: 'Calificativ: Foarte bine / Magna Cum Laude — Universitatea Babeș-Bolyai, Cluj-Napoca. 2013 – 2020, Doctorand, Școala Doctorală de Psihologie Cognitivă Aplicată, coordonator prof. univ. dr. Mircea Miclea, Departamentul de Psihologie, Universitatea Babeș-Bolyai.',
-    thesis: 'SELECȚIA STRATEGIILOR DE REGLARE EMOȚIONALĂ ȘI INTENSITATEA AFECTIVĂ'
+    thesis: 'Selecția strategiilor de reglare emoțională și intensitatea afectivă'
   },
   {
     year: '2009 – 2011',
@@ -78,9 +78,10 @@ export const education = [
 // Sectiile cu liste simple (sir de caractere)
 export const training = [
   'Workshop: “Schema Focused Therapy”, 21–23 July 2010, Jeffrey Young, Cluj-Napoca, Romania.',
-  '20–21 May: Functional Analysis and Motivational Enhancement, Behavioral Activation for Performance, Prof. Ph.D. Carl Lejuez, Maryland University — International Coaching Institute.',
-  'Workshop: Behavioral Activation. Theory and Practice. Dr. Carl W. Lejuez, 9–10 June, Cluj-Napoca, Romania.',
-  'Clinical Cognitive Neurosciences — Challenges and solutions for pediatric neuroimaging; Making MR Imaging Child’s Play: challenges and solutions for pediatric neuroimaging and clinical research. Nadine Gaab, PhD, Harvard Medical School, USA, 1–2 June, Cluj-Napoca, Romania.',
+  'Workshop: Behavioral Activation. Theory and Practice. Dr. Carl W. Lejuez, 9–10 June 2009, Cluj-Napoca, Romania.',
+  'Clinical Cognitive Neurosciences — Challenges and solutions for pediatric neuroimaging; Making MR Imaging Child’s Play: challenges and solutions for pediatric neuroimaging and clinical research. Nadine Gaab, PhD, Harvard Medical School, USA, 1–2 June 2009, Cluj-Napoca, Romania.',
+  'Functional Analysis and Motivational Enhancement, Behavioral Activation for Performance. Prof. Ph.D. Carl Lejuez, Maryland University — International Coaching Institute, 20–21 May 2009.',
+  'Helping Students Succeed. A Multiple Levels Counseling Intervention. Glenn Hirsch, Ph.D., L.P., University of Minnesota, USA, 18–21 May 2009.',
   'Workshop: Înțelegerea și controlul emoțiilor. Aurora Szentagotai, PhD. “Tendențe Actuale și Perspective”, National Conference of Psychology Students, 1 April 2009.',
   'Acceptance and Mindfulness Techniques in Cognitive Behavioral Psychotherapies. ZFPSE3, 25 March 2009.',
   'Advances in the Psychiatric Nosological Assessment. Clinical Structured Interviews; SCID I and SCID II. Prof. Michael First, M.D., Ph.D., 27–28 March 2009.',
@@ -90,8 +91,7 @@ export const training = [
   'Obsessive-Compulsive Disorder. A problem of intensity and disability. Dr. Sharon Freeman, Dr. Aurora Szentagotai — International Congress of Cognitive and Behavioral Psychotherapies “Latini Dies”, Cluj-Napoca, 29–30 September 2007.',
   'Cognitive Behavioral Psychotherapy in Personality Disorders. Borderline Personality Disorder. Dr. Arthur Freeman — International Congress of Cognitive and Behavioral Psychotherapies “Latini Dies”, Cluj-Napoca, 29–30 September 2007.',
   'International Satellite Symposium of Third National Conference of Psychology, “Developmental Cognitive and Affective Neuroscience”, 20–21 May 2006: Dr. Charles Nelson (Harvard Medical School, USA), Dr. Nathan Fox (University of Maryland, USA), Dr. Heather Henderson (University of Miami, USA), Dr. Leslie Carver (University of California).',
-  'Personality Disorders in Children and Adolescents. Dr. Arthur Freeman — Third National Conference of Psychology, 18–21 May 2006, Cluj-Napoca, Romania.',
-  'Helping Students Succeed. A Multiple Levels Counseling Intervention. Glenn Hirsch, Ph.D., L.P., University of Minnesota, USA.'
+  'Personality Disorders in Children and Adolescents. Dr. Arthur Freeman — Third National Conference of Psychology, 18–21 May 2006, Cluj-Napoca, Romania.'
 ];
 
 export const qualifications = [
@@ -136,7 +136,7 @@ export const educationEn = [
     year: '2020',
     role: 'PhD in Psychology',
     detail: 'Grade: Excellent / Magna Cum Laude — Babeș-Bolyai University, Cluj-Napoca. 2013 – 2020, doctoral student, Doctoral School of Applied Cognitive Psychology, supervisor Prof. Mircea Miclea, Department of Psychology, Babeș-Bolyai University.',
-    thesis: 'SELECȚIA STRATEGIILOR DE REGLARE EMOȚIONALĂ ȘI INTENSITATEA AFECTIVĂ'
+    thesis: 'Selecția strategiilor de reglare emoțională și intensitatea afectivă'
   },
   {
     year: '2009 – 2011',
@@ -164,9 +164,10 @@ export const educationEn = [
 
 export const trainingEn = [
   'Workshop: “Schema Focused Therapy”, 21–23 July 2010, Jeffrey Young, Cluj-Napoca, Romania.',
-  '20–21 May: Functional Analysis and Motivational Enhancement, Behavioral Activation for Performance, Prof. Ph.D. Carl Lejuez, Maryland University — International Coaching Institute.',
-  'Workshop: Behavioral Activation. Theory and Practice. Dr. Carl W. Lejuez, 9–10 June, Cluj-Napoca, Romania.',
-  'Clinical Cognitive Neurosciences — Challenges and solutions for pediatric neuroimaging; Making MR Imaging Child’s Play: challenges and solutions for pediatric neuroimaging and clinical research. Nadine Gaab, PhD, Harvard Medical School, USA, 1–2 June, Cluj-Napoca, Romania.',
+  'Workshop: Behavioral Activation. Theory and Practice. Dr. Carl W. Lejuez, 9–10 June 2009, Cluj-Napoca, Romania.',
+  'Clinical Cognitive Neurosciences — Challenges and solutions for pediatric neuroimaging; Making MR Imaging Child’s Play: challenges and solutions for pediatric neuroimaging and clinical research. Nadine Gaab, PhD, Harvard Medical School, USA, 1–2 June 2009, Cluj-Napoca, Romania.',
+  'Functional Analysis and Motivational Enhancement, Behavioral Activation for Performance. Prof. Ph.D. Carl Lejuez, Maryland University — International Coaching Institute, 20–21 May 2009.',
+  'Helping Students Succeed. A Multiple Levels Counseling Intervention. Glenn Hirsch, Ph.D., L.P., University of Minnesota, USA, 18–21 May 2009.',
   'Workshop: Understanding and controlling emotions. Aurora Szentagotai, PhD. “Current Trends and Perspectives”, National Conference of Psychology Students, 1 April 2009.',
   'Acceptance and Mindfulness Techniques in Cognitive Behavioral Psychotherapies. ZFPSE3, 25 March 2009.',
   'Advances in the Psychiatric Nosological Assessment. Clinical Structured Interviews; SCID I and SCID II. Prof. Michael First, M.D., Ph.D., 27–28 March 2009.',
@@ -176,8 +177,7 @@ export const trainingEn = [
   'Obsessive-Compulsive Disorder. A problem of intensity and disability. Dr. Sharon Freeman, Dr. Aurora Szentagotai — International Congress of Cognitive and Behavioral Psychotherapies “Latini Dies”, Cluj-Napoca, 29–30 September 2007.',
   'Cognitive Behavioral Psychotherapy in Personality Disorders. Borderline Personality Disorder. Dr. Arthur Freeman — International Congress of Cognitive and Behavioral Psychotherapies “Latini Dies”, Cluj-Napoca, 29–30 September 2007.',
   'International Satellite Symposium of Third National Conference of Psychology, “Developmental Cognitive and Affective Neuroscience”, 20–21 May 2006: Dr. Charles Nelson (Harvard Medical School, USA), Dr. Nathan Fox (University of Maryland, USA), Dr. Heather Henderson (University of Miami, USA), Dr. Leslie Carver (University of California).',
-  'Personality Disorders in Children and Adolescents. Dr. Arthur Freeman — Third National Conference of Psychology, 18–21 May 2006, Cluj-Napoca, Romania.',
-  'Helping Students Succeed. A Multiple Levels Counseling Intervention. Glenn Hirsch, Ph.D., L.P., University of Minnesota, USA.'
+  'Personality Disorders in Children and Adolescents. Dr. Arthur Freeman — Third National Conference of Psychology, 18–21 May 2006, Cluj-Napoca, Romania.'
 ];
 
 export const qualificationsEn = [
