@@ -1,87 +1,88 @@
 # DRAFT — „Poți șterge o frică din memorie?” (RO)
 
-Nepublicat. Salvat 22 Dec 2026, rescris în aceeași zi după indicația userului: **fără reportaj de laborator, articolul e despre mecanism; detaliile din studii rămân în `research/`, iar în text doar referințe scurte (revistă + an) sau ce ajută cititorul să înțeleagă.**
+Nepublicat. Salvat 22 Dec 2026, a patra versiune. Reguli din această zi, toate de la user:
 
-**Ce e:** articol despre cum se actualizează (sau nu) o teamă: predicție, nepotrivire, atenție ca greutate, de ce nu există „fereastră de ștergere”, ce se întâmplă în schimb. Nu e articol despre studii.
+1. **fără reportaj de laborator** — articolul merge pe mecanism; procedura, numerele, eșantioanele rămân în `research/`;
+2. **citații (primul autor et al., anul)**, nu nume de revistă;
+3. **fără exprimări defecte**: fraze scurte, subiect exprimat, verb la indicativ, fără elipse de tip „o formulă de repetat”;
+4. **cititorul nu se lasă în aer** — articolul se termină cu ce rămâne după ce cade promisiunea, nu cu un disclaimer.
 
-**Reguli bifate:** fără REBT, fără descriere a cabinetului sau a ședințelor, fără povești de clienți, fără promisiune de vindecare, fără nume de autori. Referințele din text sunt (revistă, an), nu nume. Tot ce afirmă e susținut de textele primare citite, enumerate în `research/verificare-reconsolidare-actualizare-credinte-2026-12-22.md`.
+**Ce s-a schimbat la această trecere (după feedback primit din exterior):** blockquote-ul a urcat primul, ca voce a cititorului; titlul are acum variantă cu cârlig; lipsa de replici din 2010 încoace e susținută de un text citit integral (Schroyens et al., 2023, care enumerează eșecurile de replicare, incl. Chalkia 2020, și scrie explicit că teoria „prezently cannot illuminate which factors explain the negative results”); secțiunea finală nu mai repetă lista de semne de promisiune, ci închide cu ce rămâne; tonul final e invitație, nu disclaimer.
 
-**De decis de user:** titlul; dacă references în paranteză rămân sau le scoatem cu totul.
+**Nu a intrat în text, pentru că n-am citit textul primar:** metaanaliza Kredlow et al., 2016; Bos et al., 2014; Soeter & Kindt, 2011; Golkar et al., 2012; modelul de învățare inhibitorie al lui Craske; „Therapeutic Reconsolidation Process” (Ecker). Ceea ce spun despre aceste lucruri e acoperit de Sursele citite integral sau e argument de mecanism, fără citare.
+
+**Reguli bifate:** fără REBT, fără descriere a cabinetului sau a ședințelor, fără povești de clienți, fără promisiune de vindecare. Fiecare afirmație e susținută de un text primar citit, înșirat în `research/verificare-reconsolidare-actualizare-credinte-2026-12-22.md`.
 
 Când îl publicăm: `src/content/blog/ro/se-poate-sterge-o-frica.md`, oglinda `src/content/blog/en/can-you-erase-a-fear-from-memory.md`, `date:` = ziua push-ului. Linkul de întoarcere se adaugă în același commit în `schimba-ti-gandurile-nu-te-ajuta.md` și `ratione-vs-traire.md`.
 
 ---
-title: 'Poți șterge o frică din memorie?'
-description: 'Promisiunea că reactivezi o teamă și o rescrii în zece minute circulă de șaisprezece ani. Ce e adevărat în ea, ce nu e, și ce rămâne dacă o lași deoparte.'
-excerpt: 'Promisiunea că frica se rescrie într-o singură ședință sună a neuroștiință. Mecanismul din spate e altul, și e mai folositor tocmai pentru că e mai puțin spectaculos.'
+title: 'Frica nu se șterge în zece minute. Ce a rămas din promisiune'
+description: 'Promisiunea că reactivezi o teamă și o rescrii în zece minute circulă de șaisprezece ani. Ce e adevărat în ea, ce nu e, și ce rămâne în locul ei.'
+excerpt: 'Promisiunea că o singură ședință poate rescrie o frică sună a neuroștiință. Mecanismul real e mai puțin spectaculos și exact de aceea e de folos.'
 mirror: 'can-you-erase-a-fear-from-memory'
 date: 'DE COMPLETAT LA ZIUA PUSH-ULUI'
 ---
 
-Promisiunea circulă de șaisprezece ani și arată aproape mereu la fel: teama ta e stocată ca o amintire, amintirea devine instabilă în clipa în care o rechemei, deci în clipa aceea o poți rescrie. Fără exercițiu repetat, fără expunere, într-o singură întâlnire. A apărut ca rezultat de laborator în 2010 (Nature) și de atunci e vândută drept metodă.
-
-Am citit textele în care povestea a fost scrisă și apoi desfăcută. Ce rămâne după ce ridici promisiunea e o explicație mai puțin spectaculoasă despre cum se schimbă, de fapt, ceva în felul în care reacționezi. Și explicația asta e mai folositoare decât promisiunea.
-
 > „Am citit că frica se poate șterge în zece minute. De ce la mine nu a mers?”
 
-## Ce înseamnă că o teamă e o predicție
+Promisiunea circulă de șaisprezece ani și sună cam așa: teama ta este o amintire, iar o amintire devine instabilă în clipa în care o rechemei. Dacă prinzi clipa aceea, o poți rescrie. Fără exercițiu repetat, fără să înfrunți nimic, într-o singură întâlnire. A apărut ca rezultat de laborator în 2010 (Schiller et al., 2010) și de atunci este vândută ca metodă.
 
-O teamă veche nu seamănă cu o opinie pe care o poți corecta. E o anticipare antrenată: ce se va întâmpla dacă vorbești, dacă pleci, dacă nu verifici. Atâta timp cât a funcționat ca anticipare a ceea ce urmează, ea nu stă în cap ca o propoziție, ci ca o pregătire a corpului pentru un eveniment.
+Am citit articolele în care promisiunea a fost anunțată și articolele în care a fost verificată. Dacă pui promisiunea la o parte, rămâne o explicație mai puțin spectaculoasă despre cum se schimbă, de fapt, o reacție. Explicația e mai de folos decât promisiunea.
 
-De aceea, teoretic, schimbarea nu are nevoie de înțelegerea trecutului: este suficient ca predicția să greșească și ca greșeala să fie observată. Aceasta e ideea care a făcut carieră în psihoeducație sub numele de eroare de predicție — semnalul că realitatea nu a fost cea anunțată.
+## O frică nu este o opinie
 
-Merită spus clar: modelul care vorbește despre predicții și erori nu e o fotografie a creierului tău, e un cadru de lucru. Dar e un cadru care pune întrebarea corectă: nu cât de multă informație nouă primești, ci cât din ea ajunge să cântărească.
+O frică veche nu seamănă cu o opinie pe care o poți corecta. Este o anticipare învățată în timp: ce se va întâmpla dacă iei cuvântul, dacă pleci, dacă nu verifici încă o dată. Cât timp funcționează, ea nu stă în cap ca o propoziție, ci ca o pregătire a corpului pentru un eveniment.
+
+De asta, la prima vedere, schimbarea nu pare să ceară să înțelegi de unde a apărut frica. Ar fi suficient ca anticiparea să se dovedească greșită și ca greșeala să fie observată. Aceasta este ideea care a circulat mult sub numele de eroare de predicție: semnalul că realitatea nu a fost cea anunțată.
+
+Restul articolului arată de ce „la prima vedere”. E nevoie și de alte lucruri ca o greșeală să devină informație. Până acolo, merită spus ce e acest cadru: un cadru de lucru, nu o hartă a creierului tău. El pune întrebarea corectă: nu numărul de informații noi decide, ci câte dintre ele sunt luate în seamă.
 
 ## De ce aceeași dovadă contrară cântărește diferit
 
-Greutatea o dă atenția. Într-un model citit des în domeniul ăsta, atenția nu alege ce vezi, ci câtă greutate are ce vezi — tehnic, cât de precis ți se pare semnalul. E un model despre percepție, nu despre credințe, și nu trebuie umflat la altceva. Dar distincția rămâne bună de ținut: aceeași experiență care contrazice o așteptare poate să cântărească zero dacă atenția a fost ocupată cu altceva în clipa respectivă.
+Greutatea o dă atenția. Într-un model des citit în domeniu, atenția nu alege ce vezi, ci câtă greutate are ce vezi; tehnic, cât de sigur ți se pare semnalul. E un model despre percepție, nu despre credințe, și nu trebuie întins mai departe. Distincția rămâne utilă: o experiență care contrazice o așteptare poate să nu cântărească deloc dacă atenția îți e ocupată cu altceva în clipa respectivă.
 
-Asta explică de ce o situație „trăită” nu lasă nimic în urmă. Ai intrat, ai rămas, nu s-a întâmplat ce anticipai, dar cât ai stat acolo ai fost ocupat să îți monitorizezi senzațiile și ieșirile posibile. Predicția a fost contrazisă în exterior și netestată în interior.
+Asta explică de ce o situație prin care ai trecut poate să nu lase nimic în urmă. Ai intrat, ai rămas, ceea ce anticipai nu s-a întâmplat, dar cât ai stat acolo te-ai ocupat să îți urmărești senzațiile și posibilele ieșiri. Așteptarea a fost contrazisă în realitate, iar tu nu ai înregistrat asta.
 
-Cealaltă parte a adevărului e că și ideea „ne imunizăm împotriva dovezii contrare” stă încă pe jumătate. Cercetarea care a introdus ideea a arătat că oameni cu simptome depresive integrează mai greu un feedback pozitiv, iar simptomele depresive mai ridicate se asociază și azi cu o actualizare mai slabă în direcția informației pozitive — un efect mic, nu un zid (Cognitive Therapy and Research, 2022). Însă încercările de a produce artificial acest mecanism la oameni fără simptome nu le-au schimbat actualizarea așteptărilor. Deci: nu e o armură pe care o porți, e o înclinație mică, mai ales unde există deja un tipar de așteptări negative.
+Cealaltă parte e că ideea „ne protejăm de dovada contrară” stă pe dovezi subțiri. Cercetarea care a introdus-o a arătat că oamenii cu simptome depresive primesc mai greu un feedback pozitiv și că, la simptome mai mari, așteptările se schimbă mai puțin când vine informație bună. Efectul măsurat e mic (Kube & Glombiewski, 2022). Iar când același mecanism a fost provocat artificial la oameni fără simptome, așteptările lor s-au schimbat la fel de mult. Deci nu e o armură pe care o porți. E o înclinație mică, mai ales acolo unde există deja un tipar de așteptări negative.
 
-## Fereastra care promitea scurtătura
+Cadrul teoretic din spatele ideii are o limită care nu ține de date, ci de felul în care e construit. Poți ajusta oricând după fapt cât de „sigur” a fost semnalul și, cu acea ajustare, explici orice rezultat. Cât timp un cadru explică orice după fapt, nu te mai poate contrazice. Îl folosesc aici ca lentilă pentru o întrebare bună, nu ca fapt.
 
-Promisiunea din 2010 a fost atractivă pentru că oferea o cale ocolită: nu mai trebuie să treci prin nimic, doar nimeri clipa. În 2020 au apărut două texte care au schimbat tabloul: un raport de verificare și o replicare pre-înregistrată, ambele în Cortex. Rezultatele originale nu au rezistat, iar atunci când procedura a fost repetată identic, beneficiul nu a mai apărut (Cortex, 2020).
+## Fereastra care promitea o scurtătură
 
-Nu e un scandal despre un domeniu, e un lucru care se întâmplă des în știință: un efect real, dar mic, prins într-o teorie atât de flexibilă încât fiecare eșec poate fi explicat după aceea. Reviziile critice ale cadrului din spate spun clar că fenomenul de slăbire a unei memorii după reactivare există, dar că teoriile despre de ce se întâmplă nu sunt suficiente de precise ca să susțină ce s-a construit pe ele (Psychonomic Bulletin & Review, 2023).
+Promisiunea din 2010 a fost atractivă pentru că oferea o scurtătură: nu trebuie să treci prin nimic, trebuie doar să prinzi momentul potrivit. În 2020 au apărut două articole care au schimbat tabloul: un raport de verificare și o replicare anunțată înainte de strângerea datelor. Rezultatele inițiale nu au rezistat, iar când procedura a fost reluată identic, beneficiul a dispărut (Chalkia et al., 2020).
 
-Pentru cititorul care nu lucrează în cercetare, lecția e practică. Dacă o metodă promite un efect mare printr-un mecanism de memorie pe care nimeni nu poate să-l măsoare la om, în clipa în care îl aplică, atunci mecanismul e o poveste, nu o garantare. La oameni nu există încă niciun indicator care să arate dacă „fereastra” s-a deschis.
+Nu e un scandal. E un lucru frecvent în știință. Un text critic din domeniu documentează replici care nu au reprodus efectele de interferență asupra memoriei, atât fără substanță, cât și cu substanță, și spune explicit că teoria din spate nu poate arăta de ce unii prind efectul și alții nu (Schroyens et al., 2023).
+
+Pentru cine nu lucrează în cercetare, lecția e practică. Dacă o metodă promite un efect mare printr-un mecanism al memoriei pe care nimeni nu poate să-l măsoare la om în clipa în care îl folosește, atunci mecanismul e o poveste, nu o garanție. La oameni nu există încă niciun semnal care să arate dacă fereastra s-a deschis. Același test merge și la ce se vinde: o metodă care nu are nimic de făcut în săptămânile de după vinde un moment, nu o schimbare.
 
 ## Ce se întâmplă, de fapt, când ceva se schimbă
 
-Două lucruri se văd destul de clar și amândouă se vând prost.
+Două lucruri sunt destul de clare, și amândouă sunt vești proaste.
 
-**Cantitatea de contradicție contează** — o nepotrivire între așteptare și ce urmează e necesară ca ceva să se miște, dar prea multă, deodată, nu actualizează vechea predicție: pune în loc altceva. Asta apare în datele despre actualizarea memoriei de frică și e contraintuitiv pentru oricine încearcă să se convingă prin forță: cu cât îți explici mai tare și mai des de ce nu e nimic de temut, cu atât e mai probabil să scrii o predicție nouă deasupra, nu să rescrii vechea (Learning & Memory, 2014).
+**Cât de multă contradicție primești contează** — e nevoie de o nepotrivire între ce aștepți și ce urmează pentru ca ceva să se miște. Dar prea multă contradicție deodată nu actualizează vechea anticipare: pune altceva în locul ei. Datele despre memoria de frică arată asta. E contraintuitiv pentru cine încearcă să se convingă prin insistență: cu cât îți explici mai des și mai convingător de ce nu ai de ce să îți fie frică, cu atât e mai probabil să scrii o anticipare nouă deasupra, nu să o modifici pe cea veche (Sevenster et al., 2014).
 
-**Ce nu se rescrie se adaugă** — schimbarea nu e ștergere. Vechea anticipare rămâne în arhivă și concurează cu cea nouă. De-asta o zi bună nu dizolvă un tipar: ce ai învățat nou trebuie să devină mai frecvent, mai predictibil și mai atent observat decât vechiul, ca să câștige teren. E exact ce lipsește în varianta „o formulă, trei săptămâni” a schimbării cognitive.
+**Ce nu se rescrie se adaugă** — schimbarea nu înseamnă ștergere. Vechea anticipare rămâne și concurează cu cea nouă. De aceea o zi bună nu dizolvă un tipar: ce ai învățat nou trebuie să se întâmple mai des și să fie mai bine văzut decât ce ai învățat înainte. Altfel nu devine mai puternic. Exact asta lipsește în varianta „o formulă, trei săptămâni” a schimbării cognitive.
 
-Nu e o veste tristă, e o veste despre ritm. Dacă schimbarea e adăugare, atunci ea se măsoară în câte teste ai apucat să faci și în cât de clar ai văzut rezultatul fiecăruia, nu în cât de tare ai înțeles problema.
+Dacă schimbarea înseamnă adăugare, ea se măsoară în câte teste ai apucat să faci și în cât de limpede ai văzut ce s-a întâmplat la fiecare. Nu se măsoară în cât de bine ai înțeles problema.
 
 ## Cum știi dacă o experiență contrară a contat
 
-Dacă lași deoparte promisiunea ferestrei, rămâne o întrebare mai utilă: cum deosebești o experiență care a actualizat ceva de una care doar a trecut. Patru semne, în ordinea în care apar.
+Dacă lași la o parte promisiunea ferestrei, rămâne o întrebare mai folositoare: cum deosebești o experiență care a schimbat ceva de una care a trecut pur și simplu. Patru semne, în ordinea în care apar.
 
-**Ai putut spune înainte ce aștepți** — dacă nu ai o anticipare formulată, de tipul „dacă vorbesc, o să mă bloc”, atunci nu există nimic de actualizat. Ceea ce ai e o nemulțumire despre teamă, nu o predicție prinsă în situație.
+**Știi înainte ce aștepți** — dacă nu poți formula anticiparea („dacă iau cuvântul, o să mă blochez”), nu ai ce actualiza. Ai conversații despre frică, nu o anticipare prinsă în situație.
 
-**Ai prins clipa în care nu a venit** — după ce se termină, îți amintești limpede că nu s-a întâmplat nimic. În timpul situației n-ai apucat s-o vezi, pentru că atenția a fost la senzații și la ieșiri. Diferența dintre cele două e exact ceea ce decide dacă experiența a cântărit ceva.
+**Ai văzut momentul în care nu s-a întâmplat** — după ce se termină, îți amintești clar că nu s-a întâmplat nimic. În timpul situației nu ai apucat să vezi asta, pentru că atenția îți era la senzații și la ieșiri. Diferența dintre cele două decide dacă experiența a cântărit ceva.
 
-**Mișcarea e mică** — schimbarea apare prima dată ca îndoială, „poate că nu e mereu așa”, nu ca o convingere nouă. Dacă așteptarea s-a mutat cât trebuie, senzația nu e de revelație, e de excepție care începe să se adune.
+**Mișcarea e mică** — schimbarea apare prima dată ca îndoială: „poate că nu e întotdeauna așa”. Nu apare ca o convingere nouă. Când o așteptare s-a clătinat cât trebuie, senzația nu e de revelație, ci de câteva excepții care încep să se adune.
 
-**Se vede în ce faci data viitoare** — cel mai onest indicator nu e cum vorbești despre problemă după, e dacă ai făcut din nou lucrul, cu mai puțină pregătire defensivă înainte.
+**Se vede data viitoare** — cel mai sincer indicator nu e cum vorbești despre problemă după, ci dacă ai făcut din nou lucrul respectiv, cu mai puțină pregătire defensivă înainte.
 
-Direcția există fără promisiuni: ce se schimbă se schimbă pentru că ai acumulat teste, nu pentru că ai nimerit o clipă.
+## Ce rămâne
 
-## Cum recunoști o promisiune de schimbare instantanee
+Există două explicații rivale pentru ce se întâmplă când frica scade. Fie vechea anticipare este modificată, fie se construiește una nouă, care o ține pe cea veche sub control. Niciunul dintre studiile la care m-am uitat nu poate deosebi cele două la un om viu, și niciun cercetător onest nu poate spune care variantă are loc la tine.
 
-**„O singură întâlnire”** — orice metodă care nu are nimic de făcut în săptămânile de după a fost construită ca să vândă o clipă, nu o schimbare.
+Ce contează e că, din ambele variante, ce ai de făcut e la fel. Se antrenează ce ai învățat nou: în condiții diferite, cu rezultatul privit clar, de mai multe ori. Ce ai învățat înainte nu dispare. Și momentul în care reîntâlnești lucrul de care îți e frică contează: în studiul placebo-controlat pe fobie de păianjeni, avantajul de la un an a apărut doar pentru că persoana a reîntâlnit păianjenul la câteva zile, nu la patru săptămâni (Peters et al., 2025).
 
-**„Fără medicamente și fără expunere”** — varianta fără medicament a promisiunii din 2010 e cea care n-a rezistat la verificare; cele în care ceva s-a menținut au implicat și o substanță, și reîntâlnirea rapidă cu lucrul de care îți era frică (Molecular Psychiatry, 2025).
+Retrăirea singură nu adaugă informație: replasezi scena, simți din nou ce ai simțit, și rămâne doar disconfortul, uneori mai mare. Explicația are altă menire — te aduce în situație și te oprește din panică după — dar nu ține locul testelor.
 
-**Un singur studiu, fără replicări** — un rezultat izolat, într-un protocol de laborator, nu e un tratament, indiferent cât de sus a fost publicat.
-
-**„Rescrii” sau „ștergi”** — dacă textul promite ștergere, promite ceva ce nu poate fi arătat la om.
-
-**Un mecanism care explică totul** — dacă orice eșec poate fi explicat după aceea printr-o condiție care nu a fost măsurată, atunci promisiunea nu mai poate fi și verificată.
-
-Cifrele și studiile la care mă refer nu descriu viața ta și nu spun ce se face într-un cabinet. Spun cum se comportă o dovadă atunci când cineva o pune sub microscop, și cât de des promisiunile de schimbare instantanee rezistă la microscop. Rareori. Ce trebuie să se întâmple ca o predicție să se clatine, fără fereastră și fără scurtătură, am descris în [De ce „schimbă-ți gândurile” nu te ajută](/blog/schimba-ti-gandurile-nu-te-ajuta/), iar diferența dintre a înțelege și a trăi [aici](/blog/ratione-vs-traire/).
+Nu ai ratat nicio fereastră. Schimbarea pe care o susțin sursele verificate e mai lentă, mai discretă și mai puțin vânabilă decât cea din titluri, iar exact de aceea se ține. Ce trebuie să se întâmple ca o așteptare să se clatine, fără scurtătură, am descris în [De ce „schimbă-ți gândurile” nu te ajută](/blog/schimba-ti-gandurile-nu-te-ajuta/), iar despre diferența dintre a înțelege și a trăi am scris [aici](/blog/ratione-vs-traire/).
