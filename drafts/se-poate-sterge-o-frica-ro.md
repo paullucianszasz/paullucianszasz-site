@@ -1,33 +1,42 @@
-# DRAFT — „Poți șterge o frică din memorie?” (RO)
+# DRAFT — „De ce o experiență bună nu ți-a rescris frica” (RO)
 
-Nepublicat. Salvat 22 Dec 2026, a patra versiune. Reguli din această zi, toate de la user:
+Nepublicat. Salvat 22 Dec 2026, a cincea versiune. Reguli din această zi, toate de la user:
 
 1. **fără reportaj de laborator** — articolul merge pe mecanism; procedura, numerele, eșantioanele rămân în `research/`;
 2. **citații (primul autor et al., anul)**, nu nume de revistă;
 3. **fără exprimări defecte**: fraze scurte, subiect exprimat, verb la indicativ, fără elipse de tip „o formulă de repetat”;
-4. **cititorul nu se lasă în aer** — articolul se termină cu ce rămâne după ce cade promisiunea, nu cu un disclaimer.
+4. **cititorul nu se lasă în aer** — articolul se termină cu ce rămâne după ce cade promisiunea, nu cu un disclaimer;
+5. **titlul se scrie pe limba cititorului, nu pe a promisiunii**.
 
-**Ce s-a schimbat la această trecere (după feedback primit din exterior):** blockquote-ul a urcat primul, ca voce a cititorului; titlul are acum variantă cu cârlig; lipsa de replici din 2010 încoace e susținută de un text citit integral (Schroyens et al., 2023, care enumerează eșecurile de replicare, incl. Chalkia 2020, și scrie explicit că teoria „prezently cannot illuminate which factors explain the negative results”); secțiunea finală nu mai repetă lista de semne de promisiune, ci închide cu ce rămâne; tonul final e invitație, nu disclaimer.
+**Titlu fixat de user (22 Dec 2026):** „De ce o experiență bună nu ți-a rescris frica”. Argumentul lui: cine caută pe net „cum scap de frică” nu știe că în cap se poate rescrie ceva; formularea „rescris” aparține promisiunii. Consecință în text: primul paragraf descrie experiența care n-a funcționat, promisiunea apare abia în paragraful 2 ca răspuns întâlnit în cărți și podcasturi. Limba de căutare (teamă, frică, „nu s-a întâmplat nimic”) e pusă în `description` și `excerpt`, pentru că titlul nu o poate duce pe toate.
 
-**Nu a intrat în text, pentru că n-am citit textul primar:** metaanaliza Kredlow et al., 2016; Bos et al., 2014; Soeter & Kindt, 2011; Golkar et al., 2012; modelul de învățare inhibitorie al lui Craske; „Therapeutic Reconsolidation Process” (Ecker). Ceea ce spun despre aceste lucruri e acoperit de Sursele citite integral sau e argument de mecanism, fără citare.
+**Slug:** RO `se-poate-sterge-o-frica` (păstrat — e interogare reală de căutare și e scurt), EN `why-a-good-experience-did-not-rewrite-your-fear` (oglinda se rezolvă după slugul EN). De stabilit **înainte** de push, slugul nu se mai schimbă după.
+
+**Imaginea cu pergament** (scrii, ștergi, rescrii — cea din podcasturile lui Miclea) e folosită în text **fără atribuire și fără nume**: apare ca imagine familiară și e demontată în secțiunea „Ce nu se rescrie se adaugă” — nu se șterge, se scrie deasupra, iar ce e dedesubt rămâne lizibil în anumite lumini. Revine în încheiere: „nu datorezi nimănui o radieră”.
+
+**Ce s-a schimbat la trecerea de dinainte (după feedback primit din exterior):** blockquote-ul a urcat primul, ca voce a cititorului; lipsa de replici din 2010 încoace e susținută de un text citit integral (Schroyens et al., 2023, care enumerează eșecurile de replicare, incl. Chalkia 2020, și scrie explicit că teoria „presently cannot illuminate which factors explain the negative results”); secțiunea finală nu mai repetă lista de semne de promisiune, ci închide cu ce rămâne; tonul final e invitație, nu disclaimer.
+
+**Nu a intrat în text, pentru că n-am citit textul primar:** metaanaliza Kredlow et al., 2016; Bos et al., 2014; Soeter & Kindt, 2011; Golkar et al., 2012; modelul de învățare inhibitorie al lui Craske; „Therapeutic Reconsolidation Process” (Ecker). Ceea ce spun despre aceste lucruri e acoperit de sursele citite integral sau e argument de mecanism, fără citare.
 
 **Reguli bifate:** fără REBT, fără descriere a cabinetului sau a ședințelor, fără povești de clienți, fără promisiune de vindecare. Fiecare afirmație e susținută de un text primar citit, înșirat în `research/verificare-reconsolidare-actualizare-credinte-2026-12-22.md`.
 
-Când îl publicăm: `src/content/blog/ro/se-poate-sterge-o-frica.md`, oglinda `src/content/blog/en/can-you-erase-a-fear-from-memory.md`, `date:` = ziua push-ului. Linkul de întoarcere se adaugă în același commit în `schimba-ti-gandurile-nu-te-ajuta.md` și `ratione-vs-traire.md`.
+Când îl publicăm: `src/content/blog/ro/se-poate-sterge-o-frica.md`, oglinda `src/content/blog/en/why-a-good-experience-did-not-rewrite-your-fear.md`, `date:` = ziua push-ului. Linkul de întoarcere se adaugă în același commit în `schimba-ti-gandurile-nu-te-ajuta.md` și `ratione-vs-traire.md`.
 
 ---
-title: 'Frica nu se șterge în zece minute. Ce a rămas din promisiune'
-description: 'Promisiunea că reactivezi o teamă și o rescrii în zece minute circulă de șaisprezece ani. Ce e adevărat în ea, ce nu e, și ce rămâne în locul ei.'
-excerpt: 'Promisiunea că o singură ședință poate rescrie o frică sună a neuroștiință. Mecanismul real e mai puțin spectaculos și exact de aceea e de folos.'
-mirror: 'can-you-erase-a-fear-from-memory'
+title: 'De ce o experiență bună nu ți-a rescris frica'
+description: 'Ai făcut lucrul de care îți era frică, nu s-a întâmplat nimic, și frica a tot rămas. Promisiunea că o rescrii în zece minute nu a rezistat. Ce rămâne.'
+excerpt: 'Ai făcut lucrul de care îți era frică, nu s-a întâmplat nimic, și a trecut. De ce nu a rescris experiența asta frica?'
+mirror: 'why-a-good-experience-did-not-rewrite-your-fear'
 date: 'DE COMPLETAT LA ZIUA PUSH-ULUI'
 ---
 
 > „Am citit că frica se poate șterge în zece minute. De ce la mine nu a mers?”
 
-Promisiunea circulă de șaisprezece ani și sună cam așa: teama ta este o amintire, iar o amintire devine instabilă în clipa în care o rechemei. Dacă prinzi clipa aceea, o poți rescrie. Fără exercițiu repetat, fără să înfrunți nimic, într-o singură întâlnire. A apărut ca rezultat de laborator în 2010 (Schiller et al., 2010) și de atunci este vândută ca metodă.
+Ai făcut lucrul pe care îl amâni de ani de zile. Nu s-a întâmplat nimic. Câteva zile a fost bine, apoi, data viitoare, frica a fost exact cât înainte. O experiență bună, și totuși nimic rescris.
 
-Am citit articolele în care promisiunea a fost anunțată și articolele în care a fost verificată. Dacă pui promisiunea la o parte, rămâne o explicație mai puțin spectaculoasă despre cum se schimbă, de fapt, o reacție. Explicația e mai de folos decât promisiunea.
+De ce nu a rescris-o? Răspunsul popular sună a neuroștiință: teama e stocată ca o amintire, amintirea devine instabilă în clipa în care o rechemei, deci în clipa aceea o poți rescrie — fără exercițiu repetat, fără să înfrunți nimic, într-o singură întâlnire. Promisiunea a apărut ca rezultat de laborator în 2010 (Schiller et al., 2010) și de atunci e vândută ca metodă.
+
+Am citit articolele în care promisiunea a fost anunțată și articolele în care a fost verificată. Ce rămâne, dacă o lași deoparte, e o explicație mai puțin spectaculoasă despre cum se schimbă, de fapt, o reacție. E mai de folos decât promisiunea.
 
 ## O frică nu este o opinie
 
@@ -61,7 +70,7 @@ Două lucruri sunt destul de clare, și amândouă sunt vești proaste.
 
 **Cât de multă contradicție primești contează** — e nevoie de o nepotrivire între ce aștepți și ce urmează pentru ca ceva să se miște. Dar prea multă contradicție deodată nu actualizează vechea anticipare: pune altceva în locul ei. Datele despre memoria de frică arată asta. E contraintuitiv pentru cine încearcă să se convingă prin insistență: cu cât îți explici mai des și mai convingător de ce nu ai de ce să îți fie frică, cu atât e mai probabil să scrii o anticipare nouă deasupra, nu să o modifici pe cea veche (Sevenster et al., 2014).
 
-**Ce nu se rescrie se adaugă** — schimbarea nu înseamnă ștergere. Vechea anticipare rămâne și concurează cu cea nouă. De aceea o zi bună nu dizolvă un tipar: ce ai învățat nou trebuie să se întâmple mai des și să fie mai bine văzut decât ce ai învățat înainte. Altfel nu devine mai puternic. Exact asta lipsește în varianta „o formulă, trei săptămâni” a schimbării cognitive.
+**Ce nu se rescrie se adaugă** — schimbarea nu înseamnă ștergere. Imaginea familiară e a textului de pe pergament: scrii, ștergi, rescrii curat. Ce se întâmplă, de fapt, e că se scrie deasupra. Vechea anticipare rămâne sub cea nouă, uneori ștearsă, uneori lizibilă în anumite lumini, și concurează cu ce ai scris pe deasupra. De aceea o zi bună nu dizolvă un tipar: ce ai învățat nou trebuie să se întâmple mai des și să fie mai bine văzut decât ce ai învățat înainte. Altfel nu devine mai puternic. Exact asta lipsește în varianta „o formulă, trei săptămâni” a schimbării cognitive.
 
 Dacă schimbarea înseamnă adăugare, ea se măsoară în câte teste ai apucat să faci și în cât de limpede ai văzut ce s-a întâmplat la fiecare. Nu se măsoară în cât de bine ai înțeles problema.
 
@@ -85,4 +94,4 @@ Ce contează e că, din ambele variante, ce ai de făcut e la fel. Se antreneaz�
 
 Retrăirea singură nu adaugă informație: replasezi scena, simți din nou ce ai simțit, și rămâne doar disconfortul, uneori mai mare. Explicația are altă menire — te aduce în situație și te oprește din panică după — dar nu ține locul testelor.
 
-Nu ai ratat nicio fereastră. Schimbarea pe care o susțin sursele verificate e mai lentă, mai discretă și mai puțin vânabilă decât cea din titluri, iar exact de aceea se ține. Ce trebuie să se întâmple ca o așteptare să se clatine, fără scurtătură, am descris în [De ce „schimbă-ți gândurile” nu te ajută](/blog/schimba-ti-gandurile-nu-te-ajuta/), iar despre diferența dintre a înțelege și a trăi am scris [aici](/blog/ratione-vs-traire/).
+Nu ai ratat nicio fereastră. Schimbarea pe care o susțin sursele verificate e mai lentă, mai discretă și mai puțin vânabilă decât cea din titluri, iar exact de aceea se ține. Și nu datorezi nimănui o radieră: ce ai învățat nou nu trebuie să dispară pe cel vechi ca să funcționeze, ci să fie mai des repetat și mai limpede văzut, ca să devină ce citești primul. Ce trebuie să se întâmple ca o așteptare să se clatine, fără scurtătură, am descris în [De ce „schimbă-ți gândurile” nu te ajută](/blog/schimba-ti-gandurile-nu-te-ajuta/), iar despre diferența dintre a înțelege și a trăi am scris [aici](/blog/ratione-vs-traire/).
