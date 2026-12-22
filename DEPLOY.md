@@ -215,7 +215,7 @@
 - **Ce nu se atinge la tăieri:** propozițiile care poartă o citare verificată, imaginea pergamentului și finalul „Ce rămâne" (reconstruite ultima dată, sunt motivul pentru care articolul există).
 - **Preview de citit:** `drafts/preview-*.html`, generate cu `node "C:\Users\paull\AppData\Local\Temp\opencode\preview.js" drafts\<fisier>.md`. Nu se versionează (`drafts/preview-*.html` în `.gitignore`). Nimic publicat, `src/content/` neatins.
 
-## Publicare 22 Dec 2026 — „De ce o experiență bună nu ți-a rescris frica" (RO + oglindă EN)
+## Publicare 22 Dec 2026 — „De ce o experiență bună nu ți-a rescris frica" (RO + oglindă EN). Siteul are acum 11 articole RO și 11 EN, sitemap 32 URL-uri.
 
 - **Publicat:** „De ce o experiență bună nu ți-a rescris frica" — `/blog/se-poate-sterge-o-frica/`, oglinda EN „Why a good experience did not rewrite your fear" — `/en/blog/why-a-good-experience-did-not-rewrite-your-fear/`. `date: 2026-12-22`, commit `b4c466b`, push `678da42..b4c466b`. Build local 34 pagini, sitemap 30 → 32 URL-uri, linkcheck local 550 href interne, zero broken. Live verificat: 200 pe ambele, `h1` corect, 6 `h2`, un blockquote, 5 `strong`, zero `<em>`, zero `<hr>`, canonical + og:title prezente.
 - **Prima piesă publicată cu citații în corp:** (Schiller et al., 2010), (Kube & Glombiewski, 2022), (Chalkia et al., 2020), (Schroyens et al., 2023), (Sevenster et al., 2014), (Peters et al., 2025) — toate cu text primar citit integral, înșirate în `research/verificare-reconsolidare-actualizare-credinte-2026-12-22.md`. Formatul (autor et al., anul), nu revista.
