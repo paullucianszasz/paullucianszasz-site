@@ -94,7 +94,9 @@ Draft actual: `drafts/se-poate-sterge-o-frica-ro.md` — titlu fixat de user **�
 
 **Structura curentă:** blockquote-ul cititorului → experiența care n-a rescris nimic → frica nu e opinie, e anticipare → atenția ca greutate a dovezii + ce ține și ce nu din „imunizarea cognitivă" + limita de falsificabilitate a cadrului predictiv → fereastra care promitea scurtătura → actualizare versus scriere deasupra (aici imaginea pergamentului, demontată: nu se șterge, se scrie deasupra) → patru semne că o experiență contrară a contat → „Ce rămâne" (două explicații rivale, imposibil de deosebit la un om viu, aceiași pași din ambele, retrăirea fără informație nouă, „nu datorezi nimănui o radieră", „nu ai ratat nicio fereastră").
 
-**Lungime:** RO ~1.546 / EN ~1.565 — peste plafonul de casă (1.400) cu ~10%. Dacă userul vrea sub plafon, tăierile propuse, în ordine: propoziția despre falsificabilitatea cadrului predictiv (38 cuv.), propoziția „același test merge și la ce se vinde" (24), al treilea paragraf al deschiderii (30), a patra semn din „Cum știi" (28). Total ~120.
+**Lungime finală după tăieri (22 Dec 2026):** RO 1.392 cuvinte, EN 1.385 — sub plafonul de 1.400. Tăieri, în ordinea în care au fost făcute: paragraful despre falsificabilitatea cadrului predictiv, propoziția „același test merge și la ce se vinde", ultima propoziție a paragrafului 3 din deschidere, **semnul 3 din „Cum știi dacă o experiență contrară a contat"** (lista a rămas cu trei semne), propoziția de legătură din paragraful Sevenster, o propoziție din imaginea pergamentului, comasarea propoziției „nu se măsoară în cât de bine ai înțeles problema". Dacă userul cere ceva înapoi, se pune de aici, nu din altă parte.
+
+**Blockquote:** a rămas **primul** în ambele limbi (user: „sus cu el"), urmat de paragraful cu experiența.
 
 **Fraza care susține acum „replicile au eșuat" vine dintr-un text citit integral** (Schroyens et al., 2023, PMC7614440): „there has been a considerable amount of failures to conceptually or exactly replicate previously published studies that appeared to demonstrate memory reconsolidation interference (…Chalkia et al., 2020a…)" + „reconsolidation theory presently cannot illuminate which factors explain the negative results". Deci în text nu cităm studii pe care nu le-am citit (Soeter & Kindt 2011, Golkar 2012, Bos et al. 2014, Kredlow et al. 2016) — afirmația e acoperită de acest review.
 
@@ -102,7 +104,7 @@ Draft actual: `drafts/se-poate-sterge-o-frica-ro.md` — titlu fixat de user **�
 
 Linkuri interne din draft: `/blog/schimba-ti-gandurile-nu-te-ajuta/`, `/blog/ratione-vs-traire/` (EN: `why-changing-your-thoughts-doesnt-help`, `head-vs-heart`). Linkul de întoarcere (din cele două articole către acesta) se adaugă în commitul de publicare.
 
-De verificat de user înainte de publicare: slugurile (RO `se-poate-sterge-o-frica` rămâne sau trece la `de-ce-o-experienta-buna-nu-ti-a-rescris-frica`), dacă lista de citări rămâne în corp sau iese în note, lungimea (vezi mai sus), și dacă blockquote-ul rămâne pe primul loc sau coboară după paragraful cu experiența.
+De verificat de user înainte de publicare: doar dacă publicăm. Slug RO `se-poate-sterge-o-frica` confirmat (scurt, de reținut, e interogarea reală), slug EN `why-a-good-experience-did-not-rewrite-your-fear`, blockquote primul, listă de trei semne, RO 1.392 / EN 1.385 cuvinte.
 
 ## E. De refăcut dacă reintrăm în subiect
 

@@ -12,7 +12,13 @@ Nepublicat. Salvat 22 Dec 2026, a cincea versiune. Reguli din această zi, toate
 
 **Slug:** RO `se-poate-sterge-o-frica` (păstrat — e interogare reală de căutare și e scurt), EN `why-a-good-experience-did-not-rewrite-your-fear` (oglinda se rezolvă după slugul EN). De stabilit **înainte** de push, slugul nu se mai schimbă după.
 
-**Imaginea cu pergament** (scrii, ștergi, rescrii — cea din podcasturile lui Miclea) e folosită în text **fără atribuire și fără nume**: apare ca imagine familiară și e demontată în secțiunea „Ce nu se rescrie se adaugă” — nu se șterge, se scrie deasupra, iar ce e dedesubt rămâne lizibil în anumite lumini. Revine în încheiere: „nu datorezi nimănui o radieră”.
+**Blockquote:** rămâne **primul**, în RO și EN (user: „sus cu el"), apoi paragraful cu experiența.
+
+**Slug RO: `se-poate-sterge-o-frica` — rămas (user, 22 Dec 2026: „poate pentru cititorul român poate rămâne se poate șterge o frică, e mai scurt ușor de reținut").** Argumente: URL scurt, ușor de reținut, și e exact interogarea de căutare („pot șterge o frică"). Titlul rămâne „De ce o experiență bună nu ți-a rescris frica". Cost asumat: slugul nu mai seamănă cu titlul (Google nu penalizează, H1 și titlul page sunt cele care contează) și, când linkul se shareuie ca atare, slugul sună a promisiune — articolul o demontează din fraza de sub blocquote. EN: `why-a-good-experience-did-not-rewrite-your-fear` (oglinda se rezolvă după slugul EN).
+
+**Tăieri făcute ca textul să intre sub plafon (RO 1.546 → 1.392, EN 1.571 → 1.385):** paragraful despre falsificabilitatea cadrului predictiv (39 w în RO), propoziția „același test merge și ce se vinde" din secțiunea fereastra (24 w), al treilea paragraf al deschiderii, doar ultima lui propoziție (8 w), semnul 3 din „Cum știi" — „mișcarea e mică" (35 w, deci lista a devenit **trei semne**), propoziția de legătură din Sevenster (11 w), o propoziție din imaginea pergamentului (7 w), „nu se măsoară în cât de bine ai înțeles problema" comasată (3 w). Dacă se vrea înapoi ceva, de acolo se pune la loc.
+
+**Imaginea cu pergament** (scrii, ștergi, rescrii — cea din podcasturile lui Miclea) e folosită în text **fără atribuire și fără nume**: apare ca imagine familiară și e demontată în secțiunea „Ce nu se rescrie se adaugă" — nu se șterge, se scrie deasupra, iar ce e dedesubt rămâne lizibil în anumite lumini. Revine în încheiere: „nu datorezi nimănui o radieră".
 
 **Ce s-a schimbat la trecerea de dinainte (după feedback primit din exterior):** blockquote-ul a urcat primul, ca voce a cititorului; lipsa de replici din 2010 încoace e susținută de un text citit integral (Schroyens et al., 2023, care enumerează eșecurile de replicare, incl. Chalkia 2020, și scrie explicit că teoria „presently cannot illuminate which factors explain the negative results”); secțiunea finală nu mai repetă lista de semne de promisiune, ci închide cu ce rămâne; tonul final e invitație, nu disclaimer.
 
@@ -36,7 +42,7 @@ Ai făcut lucrul pe care îl amâni de ani de zile. Nu s-a întâmplat nimic. C�
 
 De ce nu a rescris-o? Răspunsul popular sună a neuroștiință: teama e stocată ca o amintire, amintirea devine instabilă în clipa în care o rechemei, deci în clipa aceea o poți rescrie — fără exercițiu repetat, fără să înfrunți nimic, într-o singură întâlnire. Promisiunea a apărut ca rezultat de laborator în 2010 (Schiller et al., 2010) și de atunci e vândută ca metodă.
 
-Am citit articolele în care promisiunea a fost anunțată și articolele în care a fost verificată. Ce rămâne, dacă o lași deoparte, e o explicație mai puțin spectaculoasă despre cum se schimbă, de fapt, o reacție. E mai de folos decât promisiunea.
+Am citit articolele în care promisiunea a fost anunțată și articolele în care a fost verificată. Ce rămâne, dacă o lași deoparte, e o explicație mai puțin spectaculoasă despre cum se schimbă, de fapt, o reacție.
 
 ## O frică nu este o opinie
 
@@ -54,35 +60,31 @@ Asta explică de ce o situație prin care ai trecut poate să nu lase nimic în 
 
 Cealaltă parte e că ideea „ne protejăm de dovada contrară” stă pe dovezi subțiri. Cercetarea care a introdus-o a arătat că oamenii cu simptome depresive primesc mai greu un feedback pozitiv și că, la simptome mai mari, așteptările se schimbă mai puțin când vine informație bună. Efectul măsurat e mic (Kube & Glombiewski, 2022). Iar când același mecanism a fost provocat artificial la oameni fără simptome, așteptările lor s-au schimbat la fel de mult. Deci nu e o armură pe care o porți. E o înclinație mică, mai ales acolo unde există deja un tipar de așteptări negative.
 
-Cadrul teoretic din spatele ideii are o limită care nu ține de date, ci de felul în care e construit. Poți ajusta oricând după fapt cât de „sigur” a fost semnalul și, cu acea ajustare, explici orice rezultat. Cât timp un cadru explică orice după fapt, nu te mai poate contrazice. Îl folosesc aici ca lentilă pentru o întrebare bună, nu ca fapt.
-
 ## Fereastra care promitea o scurtătură
 
 Promisiunea din 2010 a fost atractivă pentru că oferea o scurtătură: nu trebuie să treci prin nimic, trebuie doar să prinzi momentul potrivit. În 2020 au apărut două articole care au schimbat tabloul: un raport de verificare și o replicare anunțată înainte de strângerea datelor. Rezultatele inițiale nu au rezistat, iar când procedura a fost reluată identic, beneficiul a dispărut (Chalkia et al., 2020).
 
 Nu e un scandal. E un lucru frecvent în știință. Un text critic din domeniu documentează replici care nu au reprodus efectele de interferență asupra memoriei, atât fără substanță, cât și cu substanță, și spune explicit că teoria din spate nu poate arăta de ce unii prind efectul și alții nu (Schroyens et al., 2023).
 
-Pentru cine nu lucrează în cercetare, lecția e practică. Dacă o metodă promite un efect mare printr-un mecanism al memoriei pe care nimeni nu poate să-l măsoare la om în clipa în care îl folosește, atunci mecanismul e o poveste, nu o garanție. La oameni nu există încă niciun semnal care să arate dacă fereastra s-a deschis. Același test merge și la ce se vinde: o metodă care nu are nimic de făcut în săptămânile de după vinde un moment, nu o schimbare.
+Pentru cine nu lucrează în cercetare, lecția e practică. Dacă o metodă promite un efect mare printr-un mecanism al memoriei pe care nimeni nu poate să-l măsoare la om în clipa în care îl folosește, atunci mecanismul e o poveste, nu o garanție. La oameni nu există încă niciun semnal care să arate dacă fereastra s-a deschis.
 
 ## Ce se întâmplă, de fapt, când ceva se schimbă
 
 Două lucruri sunt destul de clare, și amândouă sunt vești proaste.
 
-**Cât de multă contradicție primești contează** — e nevoie de o nepotrivire între ce aștepți și ce urmează pentru ca ceva să se miște. Dar prea multă contradicție deodată nu actualizează vechea anticipare: pune altceva în locul ei. Datele despre memoria de frică arată asta. E contraintuitiv pentru cine încearcă să se convingă prin insistență: cu cât îți explici mai des și mai convingător de ce nu ai de ce să îți fie frică, cu atât e mai probabil să scrii o anticipare nouă deasupra, nu să o modifici pe cea veche (Sevenster et al., 2014).
+**Cât de multă contradicție primești contează** — e nevoie de o nepotrivire între ce aștepți și ce urmează pentru ca ceva să se miște. Dar prea multă contradicție deodată nu actualizează vechea anticipare: pune altceva în locul ei. Datele despre memoria de frică arată asta: cu cât îți explici mai des și mai convingător de ce nu ai de ce să îți fie frică, cu atât e mai probabil să scrii o anticipare nouă deasupra, nu să o modifici pe cea veche (Sevenster et al., 2014).
 
 **Ce nu se rescrie se adaugă** — schimbarea nu înseamnă ștergere. Imaginea familiară e a textului de pe pergament: scrii, ștergi, rescrii curat. Ce se întâmplă, de fapt, e că se scrie deasupra. Vechea anticipare rămâne sub cea nouă, uneori ștearsă, uneori lizibilă în anumite lumini, și concurează cu ce ai scris pe deasupra. De aceea o zi bună nu dizolvă un tipar: ce ai învățat nou trebuie să se întâmple mai des și să fie mai bine văzut decât ce ai învățat înainte. Altfel nu devine mai puternic. Exact asta lipsește în varianta „o formulă, trei săptămâni” a schimbării cognitive.
 
-Dacă schimbarea înseamnă adăugare, ea se măsoară în câte teste ai apucat să faci și în cât de limpede ai văzut ce s-a întâmplat la fiecare. Nu se măsoară în cât de bine ai înțeles problema.
+Dacă schimbarea înseamnă adăugare, ea se măsoară în câte teste ai apucat să faci și în cât de limpede ai văzut ce s-a întâmplat la fiecare, nu în cât de bine ai înțeles problema.
 
 ## Cum știi dacă o experiență contrară a contat
 
-Dacă lași la o parte promisiunea ferestrei, rămâne o întrebare mai folositoare: cum deosebești o experiență care a schimbat ceva de una care a trecut pur și simplu. Patru semne, în ordinea în care apar.
+Dacă lași la o parte promisiunea ferestrei, rămâne o întrebare mai folositoare: cum deosebești o experiență care a schimbat ceva de una care a trecut pur și simplu. Trei semne.
 
 **Știi înainte ce aștepți** — dacă nu poți formula anticiparea („dacă iau cuvântul, o să mă blochez”), nu ai ce actualiza. Ai conversații despre frică, nu o anticipare prinsă în situație.
 
 **Ai văzut momentul în care nu s-a întâmplat** — după ce se termină, îți amintești clar că nu s-a întâmplat nimic. În timpul situației nu ai apucat să vezi asta, pentru că atenția îți era la senzații și la ieșiri. Diferența dintre cele două decide dacă experiența a cântărit ceva.
-
-**Mișcarea e mică** — schimbarea apare prima dată ca îndoială: „poate că nu e întotdeauna așa”. Nu apare ca o convingere nouă. Când o așteptare s-a clătinat cât trebuie, senzația nu e de revelație, ci de câteva excepții care încep să se adune.
 
 **Se vede data viitoare** — cel mai sincer indicator nu e cum vorbești despre problemă după, ci dacă ai făcut din nou lucrul respectiv, cu mai puțină pregătire defensivă înainte.
 

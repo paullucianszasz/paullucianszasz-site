@@ -6,3 +6,6 @@ node_modules/
 # Build output (generat de `npm run build`; hosting static il poate folosi direct)
 # Comenteaza linia de mai jos daca vrei ca dist/ sa fie in repo.
 dist/
+
+# Preview-uri generate din drafturi (doar pentru citit, nu se versionează)
+drafts/preview-*.html
