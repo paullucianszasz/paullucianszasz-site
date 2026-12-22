@@ -42,7 +42,7 @@ Two reasons this happens, and neither is about how severe your problem is:
 
 **You lowered the stakes too much beforehand** — if you convince yourself in advance that "in the worst case I survive", the body anticipates nothing, so it cannot be contradicted. You did the thing, but without the old prediction being active. Mental preparation has a real role before a difficult situation; it also has the side effect of cancelling the test, if you use it to risk nothing.
 
-That is why a "successful" attempt can leave everything where it was. It is not evidence that the method does not work on you; it is evidence that the test did not take place, even though the action did.
+That is why a "successful" attempt can leave everything where it was. It is not evidence that the method does not work on you; it is evidence that the test did not take place, even though the action did. What can and cannot change in a fear memory is in [Why a good experience did not rewrite your fear](/en/blog/why-a-good-experience-did-not-rewrite-your-fear/).
 
 ## Where the therapeutic relationship sits, without percentages
 

@@ -74,3 +74,5 @@ Pentru că lucrul profund emoțional și de imaginerie necesită un nivel ridica
 Atingerea unor schimbări filosofice profunde și a unei stări de bine de durată este un proces care cere răbdare, implicare activă și nivelul potrivit de sprijin.
 
 Deși instrumentele digitale și AI-ul pot fi utile ca mijloace auxiliare pentru monitorizarea exercițiilor zilnice, vindecarea emoțională autentică se petrece în interiorul unei relații terapeutice sigure. Fie că optezi pentru sesiuni online sau în cabinet, colaborarea cu un psihoterapeut îți oferă spațiul protejat de care ai nevoie pentru a trece de la a **înțelege** rațional ceea ce vrei să schimbi, la a **trăi și simți** cu adevărat transformarea.
+
+Cât timp durează această trecere și de ce o singură experiență bună nu ajunge am descris în [De ce o experiență bună nu ți-a rescris frica](/blog/se-poate-sterge-o-frica/).

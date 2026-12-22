@@ -74,3 +74,5 @@ Because deep emotional and imagery work requires high levels of safety, attuneme
 Reaching deep philosophical shifts and emotional peace is a process that requires patience, active commitment, and the right level of support.
 
 While digital tools and AI can serve as helpful supplementary trackers for daily habits, true emotional healing happens within a safe therapeutic relationship. Whether online or in person, working with a trained human clinician gives you the guided space needed to move beyond simply **knowing** what to change, and into actually **feeling** the transformation.
+
+How long that passage takes, and why one good experience is not enough, is in [Why a good experience did not rewrite your fear](/en/blog/why-a-good-experience-did-not-rewrite-your-fear/).

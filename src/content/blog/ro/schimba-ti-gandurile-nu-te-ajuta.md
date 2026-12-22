@@ -42,7 +42,7 @@ Două motive pentru care se întâmplă asta, și niciunul nu e despre cât de g
 
 **Ai coborât prea de tot miza înainte** — dacă te convingi dinainte că „în cel mai rău caz supraviețuiesc”, corpul nu mai anticipează nimic, deci nu mai are cum fi contrazis. Ai făcut lucrul, dar fără ca vechea predicție să fie activă. Prepararea cognitivă are un rol real înainte de o situație grea; are și efectul secundar de a anula testul, dacă o folosești ca să nu riști nimic.
 
-De-asta un lucru „reușit” poate lăsa totul pe loc. Nu e dovada că metoda n-are priză la tine, e dovada că testul n-a avut loc, deși acțiunea a avut loc.
+De-asta un lucru „reușit” poate lăsa totul pe loc. Nu e dovada că metoda n-are priză la tine, e dovada că testul n-a avut loc, deși acțiunea a avut loc. Am scris ce se poate schimba într-o amintire de frică și ce nu, în [De ce o experiență bună nu ți-a rescris frica](/blog/se-poate-sterge-o-frica/).
 
 ## Unde stă relația terapeutică, fără procente
 

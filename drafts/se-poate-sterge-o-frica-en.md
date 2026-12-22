@@ -10,7 +10,7 @@ Când le publicăm: `src/content/blog/en/why-a-good-experience-did-not-rewrite-y
 title: 'Why a good experience did not rewrite your fear'
 description: 'You did the thing you feared, nothing happened, and the fear stayed anyway. The promise that you can rewrite it in ten minutes did not survive. What is left.'
 excerpt: 'You did the thing you feared, nothing happened, and for a while it was fine. Why did that experience not rewrite the fear?'
-mirror: 'why-a-good-experience-did-not-rewrite-your-fear'
+mirror: 'se-poate-sterge-o-frica'
 date: 'DE COMPLETAT LA ZIUA PUSH-ULUI'
 ---
 
