@@ -7,7 +7,6 @@ const { t, home } = Astro.props;
   <div class="container">
     <div class="welcome-card">
       <p class="eyebrow">{t.hero.eyebrow}</p>
-      <img class="hero-photo" src={t.hero.photo} alt={t.hero.photoAlt} />
       <h1>{t.hero.headline}</h1>
       {t.hero.lines.map((line) => <p>{line}</p>)}
       <div class="author">

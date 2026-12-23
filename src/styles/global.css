@@ -245,7 +245,7 @@ h1, h2, h4, .faq-item .q, .hero .eyebrow {
   font-weight: 400;
   line-height: 1.35;
   color: var(--dark);
-  margin: 0 0 24px;
+  margin: 10px 0 24px;
   text-align: center;
 }
 .hero p {
@@ -282,18 +282,11 @@ h1, h2, h4, .faq-item .q, .hero .eyebrow {
   font-weight: 600;
   color: var(--accent);
 }
-.hero .hero-photo {
-  display: block;
-  width: min(270px, 74%);
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  padding: 14px;
-  background: var(--white);
-  border: 1px solid var(--input-bd);
-  border-radius: 8px;
-  margin: 0 auto 24px;
-  box-shadow: 0 6px 18px rgba(var(--bar-rgb), 0.09);
-}
+/* Hero additions: claim line, credentials, booking pill.
+   Poza din hero a fost scoasa 23 Dec 2026 (user: ramane doar poza de pe /despre-mine/,
+   pana cand exista o fotografie reala intr-un cabinet propriu). Rubrica .hero-photo nu mai
+   este folosita; campurile hero.photo / hero.photoAlt rama in src/data/site.js pentru
+   reinregrare. */
 .hero .author .creds, .hero .author .creds-note { display: block; font-size: 14px; margin-top: 6px; color: #7a6a57; }
 .hero .author .creds-note a { color: var(--link); font-weight: 600; }
 .hero .author .creds-note a:hover { color: var(--link-hover); text-decoration: underline; }
